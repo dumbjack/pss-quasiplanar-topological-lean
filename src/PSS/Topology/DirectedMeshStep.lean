@@ -1,5 +1,9 @@
-import PSS.Topology.DirectedMeshGeometry
-import PSS.Topology.TriangleDivergenceAll
+module
+
+public import PSS.Topology.DirectedMeshGeometry
+public import PSS.Topology.TriangleDivergenceAll
+
+@[expose] public section
 
 set_option maxHeartbeats 600000
 
@@ -130,7 +134,7 @@ theorem goingFwd_rev {q : ctx.DSide} {h : ctx.Hit} (hq : ctx.onSide q h) :
 
 /-! ### Endpoint orientation on vertex-hole boundaries -/
 
-private theorem det_pos_of_mem_holeOpen {v : V} (r : Fin 3) {z : Point}
+theorem det_pos_of_mem_holeOpen {v : V} (r : Fin 3) {z : Point}
     (hz : z ∈ ctx.T.triangleOpen (some v)) :
     0 < triangleDet (ctx.T.corner (some v, r)) (ctx.T.corner (some v, r + 1)) z := by
   have ⟨h01, h12, h20⟩ := triangle_positive_dets_of_mem _ _ _ z (ctx.T.positive (some v)) hz
@@ -300,7 +304,7 @@ def exitSide (q : ctx.DSide) (hnh : ¬ q.isInnerHoleEntry)
     (ho : ¬ q.isOuterHoleExit) (dir : Bool) : ctx.DSide :=
   if dir then ctx.rightExitSide q hnh ho else ctx.leftExitSide q hnh ho
 
-private theorem exitSide_rev_not_hole_aux (q : ctx.DSide) (hnh : ¬ q.isInnerHoleEntry)
+theorem exitSide_rev_not_hole_aux (q : ctx.DSide) (hnh : ¬ q.isInnerHoleEntry)
     (ho : ¬ q.isOuterHoleExit) (dir : Bool) :
     ¬ (ctx.exitSide q hnh ho dir).rev.isInnerHoleEntry ∧
       ¬ (ctx.exitSide q hnh ho dir).rev.isOuterHoleExit := by
@@ -340,7 +344,7 @@ structure StepResult (q : ctx.DSide) (h : ctx.Hit)
     (ctx.X.val.curve h.1).toFun u ∈
       openTriangle (ctx.T.corner q.i) (ctx.T.corner q.j) (ctx.T.corner (ctx.leftCorner q hnh ho))
 
-private theorem gap_face_in_leftTriangle
+theorem gap_face_in_leftTriangle
     (q : ctx.DSide) (hnh : ¬ q.isInnerHoleEntry) (ho : ¬ q.isOuterHoleExit)
     (e : Edge G) (g : Fin ((ctx.W e).m + 1)) (i₀ i₁ : Fin ((ctx.W e).m + 2))
     (hend : (i₀ = g.castSucc ∧ i₁ = g.succ) ∨ (i₀ = g.succ ∧ i₁ = g.castSucc))
@@ -435,7 +439,7 @@ private theorem gap_face_in_leftTriangle
     rw [closedSegment_symm]
     exact hr'
 
-private theorem exitSide_det_neg_in_leftTriangle
+theorem exitSide_det_neg_in_leftTriangle
     (q : ctx.DSide) (hnh : ¬ q.isInnerHoleEntry) (ho : ¬ q.isOuterHoleExit)
     (dir : Bool) {z : Point}
     (hz : z ∈ openTriangle (ctx.T.corner q.i) (ctx.T.corner q.j)
@@ -673,7 +677,7 @@ theorem stepPos_injective {q : ctx.DSide} {h₁ h₂ : ctx.Hit}
 
 /-! ### Canonical forward-oriented side for each hit -/
 
-private theorem exists_fwdSide (h : ctx.Hit) :
+theorem exists_fwdSide (h : ctx.Hit) :
     ∃ q : ctx.DSide, ctx.onSide q h ∧ ctx.goingFwd q h = true := by
   obtain ⟨q, hq⟩ := ctx.exists_dSide_of_hit h
   cases hf : ctx.goingFwd q h

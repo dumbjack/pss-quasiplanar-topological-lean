@@ -1,5 +1,9 @@
-import PSS.Topology.TraceConstruction
-import PSS.Topology.PairResourcesAssembly
+module
+
+public import PSS.Topology.TraceConstruction
+public import PSS.Topology.PairResourcesAssembly
+
+@[expose] public section
 
 namespace PSS.Topology
 

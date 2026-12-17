@@ -1,4 +1,8 @@
-import PSS.Topology.GenericSmallTriangle
+module
+
+public import PSS.Topology.GenericSmallTriangle
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology

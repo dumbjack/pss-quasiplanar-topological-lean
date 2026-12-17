@@ -1,4 +1,8 @@
-import PSS.Topology.TrimmedSpokeGeometry
+module
+
+public import PSS.Topology.TrimmedSpokeGeometry
+
+@[expose] public section
 open unitInterval
 noncomputable section
 namespace PSS.Topology

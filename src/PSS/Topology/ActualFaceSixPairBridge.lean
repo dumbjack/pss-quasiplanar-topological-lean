@@ -1,5 +1,9 @@
-import PSS.Topology.ActualPassagePairBundle
-import PSS.Topology.PairResourcesAssembly
+module
+
+public import PSS.Topology.ActualPassagePairBundle
+public import PSS.Topology.PairResourcesAssembly
+
+@[expose] public section
 
 /-!
 # Actual Face Six-Pair Bridge

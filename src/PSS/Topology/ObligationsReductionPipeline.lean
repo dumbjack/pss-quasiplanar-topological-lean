@@ -1,8 +1,12 @@
-import PSS.Topology.Theorem11MasterPipeline
-import PSS.Topology.GenericTrajectoryGlue
-import PSS.Topology.ActualFaceSixPairBridge
-import PSS.Topology.GenericEventChainGlue
-import PSS.Topology.GenericMeshBudgetGlue
+module
+
+public import PSS.Topology.Theorem11MasterPipeline
+public import PSS.Topology.GenericTrajectoryGlue
+public import PSS.Topology.ActualFaceSixPairBridge
+public import PSS.Topology.GenericEventChainGlue
+public import PSS.Topology.GenericMeshBudgetGlue
+
+@[expose] public section
 
 /-!
 # Obligations Reduction Pipeline

@@ -1,4 +1,8 @@
-import PSS.Topology.HalfplaneLuneRegion
+module
+
+public import PSS.Topology.HalfplaneLuneRegion
+
+@[expose] public section
 open unitInterval
 noncomputable section
 namespace PSS.Topology

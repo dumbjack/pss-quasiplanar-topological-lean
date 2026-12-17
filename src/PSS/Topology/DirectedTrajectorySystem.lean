@@ -1,6 +1,10 @@
-import PSS.Topology.DirectedMeshStep
-import PSS.Topology.TrajectoryCrossingOrder
-import PSS.Topology.TriangleDivergenceAll
+module
+
+public import PSS.Topology.DirectedMeshStep
+public import PSS.Topology.TrajectoryCrossingOrder
+public import PSS.Topology.TriangleDivergenceAll
+
+@[expose] public section
 
 set_option maxHeartbeats 600000
 
@@ -25,7 +29,7 @@ variable {V : Type*} [LinearOrder V] [Fintype V] {G : SimpleGraph V}
 
 /-! ### Forward trajectory path and key via bounded recursion -/
 
-private def fwdPathAux : ∀ (n : ℕ) (q : ctx.DSide) (h : ctx.Hit),
+def fwdPathAux : ∀ (n : ℕ) (q : ctx.DSide) (h : ctx.Hit),
     ctx.onSide q h → ctx.remSteps q h ≤ n → TrajPath ctx.DSide
   | 0, q, h, hq, hle => by
     classical
@@ -44,7 +48,7 @@ private def fwdPathAux : ∀ (n : ℕ) (q : ctx.DSide) (h : ctx.Hit),
         (fwdPathAux n (ctx.exitSide q hh ho st.dir) st.nextHit st.next_onSide
           (by have := st.next_remSteps; omega))
 
-private theorem fwdPathAux_irrel : ∀ (n₁ n₂ : ℕ) (q : ctx.DSide) (h : ctx.Hit)
+theorem fwdPathAux_irrel : ∀ (n₁ n₂ : ℕ) (q : ctx.DSide) (h : ctx.Hit)
     (hq : ctx.onSide q h) (h₁ : ctx.remSteps q h ≤ n₁) (h₂ : ctx.remSteps q h ≤ n₂),
     ctx.fwdPathAux n₁ q h hq h₁ = ctx.fwdPathAux n₂ q h hq h₂
   | 0, 0, q, h, hq, h₁, h₂ => rfl
@@ -149,7 +153,7 @@ theorem fwdKey_injective (q : ctx.DSide) {h₁ h₂ : ctx.Hit}
 
 /-! ### Single-triangle divergence implies crossing -/
 
-private theorem crosses_of_gap_meet
+theorem crosses_of_gap_meet
     (q : ctx.DSide) (hnh : ¬ q.isInnerHoleEntry)
     {h₁ h₂ : ctx.Hit} (hq₁ : ctx.onSide q h₁) (hq₂ : ctx.onSide q h₂) (hne : h₁ ≠ h₂)
     {u v : ℝ}
@@ -224,20 +228,20 @@ private theorem crosses_of_gap_meet
     ⟨(ctx.W e₁).param st₁.gapIdx.castSucc, (ctx.W e₁).param st₁.gapIdx.succ, h0.1.le, hlt, h1.2.le⟩,
     h0.1, h1.2, hL, hR, st₁.gap_inside⟩
 
-private def orientedArc (q : ctx.DSide) (h : ctx.Hit) : Arc :=
+def orientedArc (q : ctx.DSide) (h : ctx.Hit) : Arc :=
   if ctx.goingFwd q h = true then ctx.X.val.curve h.1 else reverseArc (ctx.X.val.curve h.1)
 
-private def orientedLo {q : ctx.DSide} {h : ctx.Hit} {hnh ho}
+def orientedLo {q : ctx.DSide} {h : ctx.Hit} {hnh ho}
     (st : ctx.StepResult q h hnh ho) : ℝ :=
   if ctx.goingFwd q h = true then (ctx.W h.1).param st.gapIdx.castSucc
   else 1 - (ctx.W h.1).param st.gapIdx.succ
 
-private def orientedHi {q : ctx.DSide} {h : ctx.Hit} {hnh ho}
+def orientedHi {q : ctx.DSide} {h : ctx.Hit} {hnh ho}
     (st : ctx.StepResult q h hnh ho) : ℝ :=
   if ctx.goingFwd q h = true then (ctx.W h.1).param st.gapIdx.succ
   else 1 - (ctx.W h.1).param st.gapIdx.castSucc
 
-private theorem oriented_bounds {q : ctx.DSide} {h : ctx.Hit} {hnh ho}
+theorem oriented_bounds {q : ctx.DSide} {h : ctx.Hit} {hnh ho}
     (st : ctx.StepResult q h hnh ho) :
     0 < ctx.orientedLo st ∧ ctx.orientedLo st < ctx.orientedHi st ∧ ctx.orientedHi st < 1 := by
   have ha := ((ctx.W h.1).hit st.gapIdx.castSucc).1
@@ -250,7 +254,7 @@ private theorem oriented_bounds {q : ctx.DSide} {h : ctx.Hit} {hnh ho}
   · simp only [↓reduceIte]
     exact ⟨ha.1, hab, hb.2⟩
 
-private theorem oriented_start {q : ctx.DSide} {h : ctx.Hit} {hnh ho}
+theorem oriented_start {q : ctx.DSide} {h : ctx.Hit} {hnh ho}
     (st : ctx.StepResult q h hnh ho) :
     (ctx.orientedArc q h).toFun (ctx.orientedLo st) = ctx.pt h := by
   unfold orientedArc orientedLo
@@ -262,7 +266,7 @@ private theorem oriented_start {q : ctx.DSide} {h : ctx.Hit} {hnh ho}
     have he := (st.gap_endpoints_of_fwd hf).1
     exact congrArg (fun j => (ctx.X.val.curve h.1).toFun ((ctx.W h.1).param j)) he.symm
 
-private theorem oriented_finish {q : ctx.DSide} {h : ctx.Hit} {hnh ho}
+theorem oriented_finish {q : ctx.DSide} {h : ctx.Hit} {hnh ho}
     (st : ctx.StepResult q h hnh ho) :
     (ctx.orientedArc q h).toFun (ctx.orientedHi st) = ctx.pt st.nextHit := by
   unfold orientedArc orientedHi
@@ -274,7 +278,7 @@ private theorem oriented_finish {q : ctx.DSide} {h : ctx.Hit} {hnh ho}
     have he := (st.gap_endpoints_of_fwd hf).2
     rw [he]; rfl
 
-private theorem oriented_inside {q : ctx.DSide} {h : ctx.Hit} {hnh ho}
+theorem oriented_inside {q : ctx.DSide} {h : ctx.Hit} {hnh ho}
     (st : ctx.StepResult q h hnh ho) :
     ∀ t ∈ Set.Ioo (ctx.orientedLo st) (ctx.orientedHi st),
       (ctx.orientedArc q h).toFun t ∈
@@ -288,7 +292,7 @@ private theorem oriented_inside {q : ctx.DSide} {h : ctx.Hit} {hnh ho}
   · simp only [hf, ↓reduceIte] at ht ⊢
     exact st.gap_inside t ht
 
-private theorem crosses_of_oriented_meet
+theorem crosses_of_oriented_meet
     (q : ctx.DSide) (hnh : ¬ q.isInnerHoleEntry)
     {h₁ h₂ : ctx.Hit} (hq₁ : ctx.onSide q h₁) (hq₂ : ctx.onSide q h₂) (hne : h₁ ≠ h₂)
     {u v : ℝ}
@@ -309,7 +313,7 @@ private theorem crosses_of_oriented_meet
       hu ⟨by linarith [hv.2], by linarith [hv.1]⟩ heq
   · exact ctx.crosses_of_gap_meet q hnh hq₁ hq₂ hne hu hv heq
 
-private theorem pt_ne_corner (h : ctx.Hit) (c : GenericTriangleSystem.Corner (V := V)) :
+theorem pt_ne_corner (h : ctx.Hit) (c : GenericTriangleSystem.Corner (V := V)) :
     ctx.pt h ≠ ctx.T.corner c :=
   fun he => ctx.pt_notMem_corners h ⟨c, he.symm⟩
 
@@ -497,11 +501,11 @@ theorem fwdKey_reversal_crosses (q : ctx.DSide) {h₁ h₂ : ctx.Hit}
 
 /-! ### Two-order crossing system on each directed mesh side -/
 
-private theorem fwdKey_side_injective (q : ctx.DSide) :
+theorem fwdKey_side_injective (q : ctx.DSide) :
     Function.Injective (fun y : ctx.SideHit q => ctx.fwdKey q y.1 y.2) :=
   fun _ _ h => Subtype.ext (ctx.fwdKey_injective q _ _ h)
 
-private theorem bwdKey_side_injective (q : ctx.DSide) :
+theorem bwdKey_side_injective (q : ctx.DSide) :
     Function.Injective (fun y : ctx.SideHit q =>
       OrderDual.toDual (ctx.fwdKey q.rev y.1 ((ctx.onSide_rev q y.1).mpr y.2))) :=
   fun _ _ h => Subtype.ext (ctx.fwdKey_injective q.rev _ _ (OrderDual.toDual.injective h))

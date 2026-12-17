@@ -1,5 +1,9 @@
-import PSS.Topology.ActualTrianglePassageExtraction
-import PSS.Topology.TrianglePairCharging
+module
+
+public import PSS.Topology.ActualTrianglePassageExtraction
+public import PSS.Topology.TrianglePairCharging
+
+@[expose] public section
 
 set_option maxHeartbeats 600000
 
@@ -10,23 +14,6 @@ namespace GenericTriangleSystem
 variable {V : Type*} [LinearOrder V] [Fintype V] {G : SimpleGraph V}
 variable {D : Drawing G} {C : ∀ e, (D.curve e).SimpleChain} {F : Set Point}
 variable (T : GenericTriangleSystem D C F)
-
-private theorem meshSideEvent_cast_edge
-    (M : Set (Set Point)) (hsub : M ⊆ T.candidateSegments)
-    (X : FiniteCutDrawing G (meshCuts M)) (s t : M) (d : Fin 2)
-    (hst : s = t) (x : T.MeshSideEvent M hsub X s d) :
-    (Eq.mp (congrArg (fun z : M => T.MeshSideEvent M hsub X z d) hst) x).1 = x.1 := by
-  cases hst
-  rfl
-
-private theorem meshSideEvent_cast_edgeParam
-    (M : Set (Set Point)) (hsub : M ⊆ T.candidateSegments)
-    (X : FiniteCutDrawing G (meshCuts M)) (s t : M) (d : Fin 2)
-    (hst : s = t) (x : T.MeshSideEvent M hsub X s d) :
-    (Eq.mp (congrArg (fun z : M => T.MeshSideEvent M hsub X z d) hst) x).2.edgeParam =
-      x.2.edgeParam := by
-  cases hst
-  rfl
 
 abbrev ActualPassageGapIndex
     (M : Set (Set Point)) (hB : T.boundarySegments ⊆ M) (hM : M.Finite)

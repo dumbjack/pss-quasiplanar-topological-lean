@@ -1,5 +1,9 @@
-import PSS.Topology.ConcreteEventTraceAssembly
-import PSS.Topology.TraceConstruction
+module
+
+public import PSS.Topology.ConcreteEventTraceAssembly
+public import PSS.Topology.TraceConstruction
+
+@[expose] public section
 
 /-!
 # Generic Event Chain Glue

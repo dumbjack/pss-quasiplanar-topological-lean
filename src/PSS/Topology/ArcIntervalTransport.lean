@@ -1,5 +1,9 @@
-import PSS.Topology.DiskCrosscut
-import PSS.Topology.CrossingOrders
+module
+
+public import PSS.Topology.DiskCrosscut
+public import PSS.Topology.CrossingOrders
+
+@[expose] public section
 open unitInterval
 noncomputable section
 namespace PSS.Topology

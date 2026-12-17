@@ -1,4 +1,8 @@
-import PSS.Topology.MaximalMeshSegments
+module
+
+public import PSS.Topology.MaximalMeshSegments
+
+@[expose] public section
 noncomputable section
 namespace PSS.Topology
 

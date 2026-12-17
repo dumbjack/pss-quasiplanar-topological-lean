@@ -1,4 +1,8 @@
-import PSS.Topology.PolygonalChainMinimal
+module
+
+public import PSS.Topology.PolygonalChainMinimal
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology

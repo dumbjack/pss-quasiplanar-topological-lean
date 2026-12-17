@@ -1,5 +1,9 @@
-import PSS.Topology.TriangleDivergenceAll
-import PSS.Topology.TrajectoryCrossingOrder
+module
+
+public import PSS.Topology.TriangleDivergenceAll
+public import PSS.Topology.TrajectoryCrossingOrder
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology

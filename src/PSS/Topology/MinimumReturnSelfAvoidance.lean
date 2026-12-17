@@ -1,4 +1,8 @@
-import PSS.Topology.TransverseReturnTails
+module
+
+public import PSS.Topology.TransverseReturnTails
+
+@[expose] public section
 open unitInterval
 noncomputable section
 namespace PSS.Topology

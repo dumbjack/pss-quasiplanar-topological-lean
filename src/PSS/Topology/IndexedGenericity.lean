@@ -1,4 +1,8 @@
-import PSS.Topology.VertexTriangleSystem
+module
+
+public import PSS.Topology.VertexTriangleSystem
+
+@[expose] public section
 noncomputable section
 namespace PSS.Topology
 

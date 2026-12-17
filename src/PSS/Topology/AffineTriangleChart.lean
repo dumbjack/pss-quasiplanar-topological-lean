@@ -1,4 +1,8 @@
-import PSS.Topology.PlaneCutTransport
+module
+
+public import PSS.Topology.PlaneCutTransport
+
+@[expose] public section
 noncomputable section
 namespace PSS.Topology
 

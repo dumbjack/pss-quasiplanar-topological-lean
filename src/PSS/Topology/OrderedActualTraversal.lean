@@ -1,4 +1,8 @@
-import PSS.Topology.ActualMiddleTraversal
+module
+
+public import PSS.Topology.ActualMiddleTraversal
+
+@[expose] public section
 noncomputable section
 namespace PSS.Topology
 variable {V : Type*} [LinearOrder V] [Fintype V] {G : SimpleGraph V}

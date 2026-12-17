@@ -1,0 +1,90 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "The quadratic edge bound for topological quasiplanar graphs"
+  description: >-
+    A Lean 4 formalization of Theorem 1.1 of Quadratic and linear bounds for
+    quasiplanar graphs. A finite simple graph on n vertices drawn in the plane
+    by simple arcs with no k pairwise crossing edges has at most 108 k² n
+    edges, for every k ≥ 2. Two edges cross when their interiors intersect.
+    The proof formalizes a triangulation and charging argument and counts
+    undirected edges using Mathlib's edge finset.
+  authors:
+    - "Hong Haomiao"
+  responsible_maintainers:
+    - "Hong Haomiao"
+  license: "Apache-2.0"
+
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05C10", "68R10"]
+
+sources:
+  - title: "Quadratic and linear bounds for quasiplanar graphs"
+    authors:
+      - "Aleksa Milojević"
+      - "Patryk Morawski"
+      - "János Pach"
+      - "Ankan Sadhu"
+      - "Benny Sudakov"
+      - "Gábor Tardos"
+      - "István Tomon"
+      - "Ji Zeng"
+    id: "arXiv:2611.21416v4"
+    type: "preprint"
+    location: "https://arxiv.org/abs/2611.21416v4"
+    relationship: formalizes
+    license: "CC-BY-4.0"
+    note: "Theorem 1.1 and its proof in Section 2 are the source for the topological upper bound."
+
+status:
+  scope: >-
+    The selected theorem gives the general topological upper bound with
+    explicit constant 108, including the case of zero vertices. It covers
+    finite simple graphs and k ≥ 2. The paper's straight-line bound and
+    lower-bound constructions are outside this submission.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+
+automation:
+  methods:
+    - method: autonomous
+      models: []
+      framework: "Original tools and model versions unreported"
+      tool_setup: "AI generated the formal proof development. Lean 4 and Mathlib were used for checking."
+    - method: agent
+      models: []
+      framework: "OpenAI Codex"
+      tool_setup: "Prepared the Palomar modules and metadata, ported the project to Lean modules, and ran build checks."
+  notes: >-
+    Hong Haomiao reports that the proof development was entirely AI-generated.
+    The original model names, prompting history, and cost were not supplied.
+
+fidelity:
+  divergences: >-
+    The formal statement fixes the absolute constant at 108. It takes an
+    explicit drawing and a vertex order to orient each undirected edge.
+    Decidable adjacency is used to compute the Mathlib edge finset. A
+    simple arc is represented by a continuous map on the real line that is
+    injective on [0,1]. Restricting this map recovers the arc, and any such arc
+    extends by clamping. Interior intersection includes tangential contact,
+    in accordance with the non-endpoint intersection convention in Section 2.1
+    of the source. The input need not be polygonal or in general position.
+
+review:
+  status: "Machine-checked; independent human review unreported"
+  notes: >-
+    The project includes Lean build and axiom audit records. A previous local
+    independent kernel replay passed for the main theorem module. The
+    formalizer did not report an independent human mathematical review.
+
+alignment:
+  namespace: "PSS.Topology"
+  statements:
+    - source: "arXiv:2611.21416v4, Theorem 1.1"
+      lean: "PSS.Topology.quasiplanar_edge_bound"
+      module: "Solution"
+      status: "proved"
+      note: "The Mathlib edge-finset formulation of Theorem 1.1 with uniform constant 108."

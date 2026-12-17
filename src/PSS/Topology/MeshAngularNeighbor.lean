@@ -1,4 +1,8 @@
-import PSS.Topology.MeshEmptyWedgeTriangle
+module
+
+public import PSS.Topology.MeshEmptyWedgeTriangle
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology

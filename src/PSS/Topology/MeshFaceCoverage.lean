@@ -1,4 +1,8 @@
-import PSS.Topology.MeshCoverageRay
+module
+
+public import PSS.Topology.MeshCoverageRay
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology

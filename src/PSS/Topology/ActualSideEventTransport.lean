@@ -1,4 +1,8 @@
-import PSS.Topology.ActualTraversalSideEvents
+module
+
+public import PSS.Topology.ActualTraversalSideEvents
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology

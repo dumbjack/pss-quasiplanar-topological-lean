@@ -1,4 +1,8 @@
-import PSS.Topology.MeshTriangleIncidence
+module
+
+public import PSS.Topology.MeshTriangleIncidence
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology

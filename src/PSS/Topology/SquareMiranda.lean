@@ -1,5 +1,9 @@
-import PSS.Topology.SquareCircleLift
-import PSS.Topology.Basic
+module
+
+public import PSS.Topology.SquareCircleLift
+public import PSS.Topology.Basic
+
+@[expose] public section
 open unitInterval
 noncomputable section
 namespace PSS.Topology

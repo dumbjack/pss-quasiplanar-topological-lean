@@ -1,4 +1,8 @@
-import PSS.Topology.ChainNodeLabels
+module
+
+public import PSS.Topology.ChainNodeLabels
+
+@[expose] public section
 noncomputable section
 namespace PSS.Topology
 

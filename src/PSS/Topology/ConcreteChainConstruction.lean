@@ -1,5 +1,9 @@
-import PSS.Topology.GenericEventChainGlue
-import PSS.Topology.ConcreteEventTraceAssembly
+module
+
+public import PSS.Topology.GenericEventChainGlue
+public import PSS.Topology.ConcreteEventTraceAssembly
+
+@[expose] public section
 
 noncomputable section
 

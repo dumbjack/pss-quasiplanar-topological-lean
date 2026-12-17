@@ -36,7 +36,7 @@ for p in SRC.rglob("*.lean"):
     files[".".join(rel.with_suffix("").parts)] = p
 
 deps = {
-    m: re.findall(r"(?m)^import\s+(PSS(?:\.[\w.]+)?)", p.read_text(encoding="utf-8"))
+    m: re.findall(r"(?m)^(?:public\s+)?import\s+(PSS(?:\.[\w.]+)?)", p.read_text(encoding="utf-8"))
     for m, p in files.items()
 }
 

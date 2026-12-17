@@ -1,6 +1,10 @@
-import PSS.Topology.HalfplaneCrosscut
-import Mathlib.Analysis.Convex.PathConnected
-import Mathlib.Analysis.Normed.Module.Convex
+module
+
+public import PSS.Topology.HalfplaneCrosscut
+public import Mathlib.Analysis.Convex.PathConnected
+public import Mathlib.Analysis.Normed.Module.Convex
+
+@[expose] public section
 open unitInterval
 noncomputable section
 namespace PSS.Topology

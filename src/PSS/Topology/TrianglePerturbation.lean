@@ -1,4 +1,8 @@
-import PSS.Topology.IndexedGenericity
+module
+
+public import PSS.Topology.IndexedGenericity
+
+@[expose] public section
 noncomputable section
 namespace PSS.Topology
 

@@ -1,4 +1,8 @@
-import PSS.Topology.ActualMeshEventOrder
+module
+
+public import PSS.Topology.ActualMeshEventOrder
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology

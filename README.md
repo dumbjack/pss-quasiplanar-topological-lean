@@ -2,6 +2,8 @@
 
 Unconditional Lean 4 formalization of the general topological $O(k^2 n)$ edge bound for $k$-quasiplanar graphs (Theorem 1.1 of [arXiv:2611.21416](https://arxiv.org/abs/2611.21416), *Quadratic and linear bounds for quasiplanar graphs*, by Aleksa Milojević, Patryk Morawski, János Pach, Ankan Sadhu, Benny Sudakov, Gábor Tardos, Istvan Tomon, and Ji Zeng), with explicit constant **108**.
 
+Formalization credited to **Hong Haomiao**. The proof development was entirely AI-generated.
+
 > **Scope note:** This repository covers **general topological** $k$-quasiplanar drawings ($O(k^2 n)$). It is strictly separate from the straight-line geometric track ($8kn$ and $10|V|$ for $k=3$).
 
 ## Main Theorems
@@ -59,7 +61,26 @@ The final five closing modules assemble the normalized mesh into concrete chargi
 4. `PSS.Topology.ActualPairResources` — six oriented exit pairs per triangle face, verification of the Lemma 2.6 initial/final-segment condition (`directedExitPair_paperPairCondition`), and `actualPairResources`.
 5. `PSS.Topology.UnconditionalTheorem11` — concrete `actualTrace`, `edgeCount_le_108_k2_n`, and the top-level unconditional theorems.
 
+## Palomar submission
+
+[Challenge.lean](Challenge.lean) states the topological upper bound against
+Mathlib alone. [Solution.lean](Solution.lean) proves the same declaration using
+the existing formalization. [comparator.json](comparator.json) selects that
+declaration and allows the three standard Lean axioms.
+[formalization.yaml](formalization.yaml) records the source, attribution, scope
+and AI provenance.
+
+```bash
+lake build Challenge Solution
+lake comparator --config comparator.json
+```
+
 ## Verification Summary (2026-12-17)
+
+The recorded counts and logs below are from the original proof snapshot,
+before the Palomar module port. The Palomar Challenge contains one intentional
+proof placeholder for Comparator. The Solution and proof development are
+checked independently of that file.
 
 - **Toolchain:** Lean `4.36.0` (`611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9`), Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`, `arm64-apple-darwin24.6.0`.
 - **Compilation (`PSS` root):** **`127/127` passed, `failed=0`** (exit code `0`; per-module exit codes and warning counts in [`evidence/compile_summary.tsv`](evidence/compile_summary.tsv)). All 5 closing modules and `PSS` compiled with **0 errors and 0 warnings**. Across the 61 older upstream modules with warnings, there are 181 pre-existing linter warnings (none containing `sorry`, `admit`, `unsafe`, or `error`).

@@ -1,6 +1,10 @@
-import PSS.Topology.ActualSideEventTransport
-import PSS.Topology.HalfplaneCrosscut
-import PSS.Topology.TriangleRayExit
+module
+
+public import PSS.Topology.ActualSideEventTransport
+public import PSS.Topology.HalfplaneCrosscut
+public import PSS.Topology.TriangleRayExit
+
+@[expose] public section
 set_option maxHeartbeats 600000
 
 

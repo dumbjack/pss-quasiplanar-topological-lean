@@ -1,4 +1,8 @@
-import PSS.Topology.SquareMiranda
+module
+
+public import PSS.Topology.SquareMiranda
+
+@[expose] public section
 open unitInterval
 noncomputable section
 namespace PSS.Topology

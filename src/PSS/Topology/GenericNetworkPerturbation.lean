@@ -1,4 +1,8 @@
-import PSS.Topology.ActualMeshCuts
+module
+
+public import PSS.Topology.ActualMeshCuts
+
+@[expose] public section
 noncomputable section
 namespace PSS.Topology
 

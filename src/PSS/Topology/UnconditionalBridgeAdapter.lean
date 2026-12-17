@@ -1,8 +1,12 @@
-import PSS.Topology.TopologicalTheorem11Assembly
-import PSS.Topology.MeshSideTrajectoryInstantiation
-import PSS.Topology.ActualSideOrderAgreement
-import PSS.Topology.PairResourcesAssembly
-import PSS.Topology.GlobalMeshCoverageAssembly
+module
+
+public import PSS.Topology.TopologicalTheorem11Assembly
+public import PSS.Topology.MeshSideTrajectoryInstantiation
+public import PSS.Topology.ActualSideOrderAgreement
+public import PSS.Topology.PairResourcesAssembly
+public import PSS.Topology.GlobalMeshCoverageAssembly
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology

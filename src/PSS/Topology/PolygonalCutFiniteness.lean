@@ -1,4 +1,8 @@
-import PSS.Topology.PolygonalDrawingNormalization
+module
+
+public import PSS.Topology.PolygonalDrawingNormalization
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology

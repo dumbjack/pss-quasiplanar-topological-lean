@@ -1,4 +1,8 @@
-import PSS.Topology.TriangleDivergenceCrossing
+module
+
+public import PSS.Topology.TriangleDivergenceCrossing
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology

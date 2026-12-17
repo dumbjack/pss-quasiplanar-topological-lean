@@ -1,5 +1,9 @@
-import PSS.Topology.MeshAngleSum
-import PSS.Topology.FiniteIntervalLength
+module
+
+public import PSS.Topology.MeshAngleSum
+public import PSS.Topology.FiniteIntervalLength
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology

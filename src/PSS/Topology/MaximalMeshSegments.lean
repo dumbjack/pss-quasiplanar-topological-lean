@@ -1,4 +1,8 @@
-import PSS.Topology.GenericSegmentGeometry
+module
+
+public import PSS.Topology.GenericSegmentGeometry
+
+@[expose] public section
 noncomputable section
 namespace PSS.Topology
 

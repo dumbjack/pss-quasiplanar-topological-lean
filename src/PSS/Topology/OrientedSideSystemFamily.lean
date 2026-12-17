@@ -1,4 +1,8 @@
-import PSS.Topology.ActualPassageOrientedEvents
+module
+
+public import PSS.Topology.ActualPassageOrientedEvents
+
+@[expose] public section
 
 set_option maxHeartbeats 600000
 

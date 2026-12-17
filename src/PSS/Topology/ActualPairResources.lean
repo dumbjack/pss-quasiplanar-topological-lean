@@ -1,5 +1,9 @@
-import PSS.Topology.DirectedTrajectorySystem
-import PSS.Topology.GlobalTraceCharging
+module
+
+public import PSS.Topology.DirectedTrajectorySystem
+public import PSS.Topology.GlobalTraceCharging
+
+@[expose] public section
 
 set_option maxHeartbeats 600000
 
@@ -80,27 +84,27 @@ theorem exitSide_rev_not_hole (q : ctx.DSide) (hnh : ¬ q.isInnerHoleEntry)
 
 /-! ### Dependent-type congruence helpers -/
 
-private theorem fwdKey_congr {q₁ q₂ : ctx.DSide} {h₁ h₂ : ctx.Hit}
+theorem fwdKey_congr {q₁ q₂ : ctx.DSide} {h₁ h₂ : ctx.Hit}
     (hq₁ : ctx.onSide q₁ h₁) (hq₂ : ctx.onSide q₂ h₂)
     (hq : q₁ = q₂) (hh : h₁ = h₂) :
     ctx.fwdKey q₁ h₁ hq₁ = ctx.fwdKey q₂ h₂ hq₂ := by
   subst hq hh; rfl
 
-private theorem stepPos_dir_congr {q₁ q₂ : ctx.DSide} {h₁ h₂ : ctx.Hit}
+theorem stepPos_dir_congr {q₁ q₂ : ctx.DSide} {h₁ h₂ : ctx.Hit}
     (hq₁ : ctx.onSide q₁ h₁) (hq₂ : ctx.onSide q₂ h₂)
     (hnh₁ : ¬ q₁.isInnerHoleEntry) (hnh₂ : ¬ q₂.isInnerHoleEntry)
     (hq : q₁ = q₂) (hh : h₁ = h₂) :
     (ctx.stepPos q₁ h₁ hq₁ hnh₁).dir = (ctx.stepPos q₂ h₂ hq₂ hnh₂).dir := by
   subst hq hh; rfl
 
-private theorem stepPos_nextHit_congr {q₁ q₂ : ctx.DSide} {h₁ h₂ : ctx.Hit}
+theorem stepPos_nextHit_congr {q₁ q₂ : ctx.DSide} {h₁ h₂ : ctx.Hit}
     (hq₁ : ctx.onSide q₁ h₁) (hq₂ : ctx.onSide q₂ h₂)
     (hnh₁ : ¬ q₁.isInnerHoleEntry) (hnh₂ : ¬ q₂.isInnerHoleEntry)
     (hq : q₁ = q₂) (hh : h₁ = h₂) :
     (ctx.stepPos q₁ h₁ hq₁ hnh₁).nextHit = (ctx.stepPos q₂ h₂ hq₂ hnh₂).nextHit := by
   subst hq hh; rfl
 
-private theorem fwdKey_step_eq (q : ctx.DSide) (h : ctx.Hit)
+theorem fwdKey_step_eq (q : ctx.DSide) (h : ctx.Hit)
     (hq : ctx.onSide q h) (hnh : ¬ q.isInnerHoleEntry)
     (ho : ¬ q.isOuterHoleExit) (dir : Bool)
     (hdir : (ctx.stepPos q h hq hnh).dir = dir)
@@ -320,7 +324,7 @@ def actualPairResources :
     (ctx.faceEntrySide_not_hole p (decodePairIdx idx).1).2
     (decodePairIdx idx).2
 
-private theorem directedExitPair_switch_of_step
+theorem directedExitPair_switch_of_step
     (q : ctx.DSide) (hnh : ¬ q.isInnerHoleEntry) (ho : ¬ q.isOuterHoleExit) (dir : Bool)
     (h : ctx.Hit) (hq : ctx.onSide q h)
     (hdir : (ctx.stepPos q h hq hnh).dir = dir)

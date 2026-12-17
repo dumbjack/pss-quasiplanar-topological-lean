@@ -1,5 +1,9 @@
-import PSS.Topology.CutFinitenessAndResources
-import Mathlib.Data.Finset.Sort
+module
+
+public import PSS.Topology.CutFinitenessAndResources
+public import Mathlib.Data.Finset.Sort
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology

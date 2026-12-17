@@ -1,4 +1,8 @@
-import PSS.Topology.GlobalVertexRayBalls
+module
+
+public import PSS.Topology.GlobalVertexRayBalls
+
+@[expose] public section
 noncomputable section
 namespace PSS.Topology
 

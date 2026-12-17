@@ -1,5 +1,9 @@
-import PSS.Topology.MeshSideTrajectoryInstantiation
-import PSS.Topology.TriangleDivergenceUnified
+module
+
+public import PSS.Topology.MeshSideTrajectoryInstantiation
+public import PSS.Topology.TriangleDivergenceUnified
+
+@[expose] public section
 
 namespace PSS.Topology
 

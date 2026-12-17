@@ -1,8 +1,12 @@
-import PSS.Topology.UnconditionalBridgeAdapter
-import PSS.Topology.ConcreteTrajectoryStep
-import PSS.Topology.ActualPassagePairBundle
-import PSS.Topology.ConcreteEventTraceAssembly
-import PSS.Topology.MeshEulerInstantiation
+module
+
+public import PSS.Topology.UnconditionalBridgeAdapter
+public import PSS.Topology.ConcreteTrajectoryStep
+public import PSS.Topology.ActualPassagePairBundle
+public import PSS.Topology.ConcreteEventTraceAssembly
+public import PSS.Topology.MeshEulerInstantiation
+
+@[expose] public section
 
 /-!
 # PSS.Topology.Theorem11MasterPipeline

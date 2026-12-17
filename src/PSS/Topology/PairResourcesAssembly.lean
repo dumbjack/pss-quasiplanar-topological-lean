@@ -1,5 +1,9 @@
-import PSS.Topology.TraceConstruction
-import PSS.Topology.OrientedSideSystemBridge
+module
+
+public import PSS.Topology.TraceConstruction
+public import PSS.Topology.OrientedSideSystemBridge
+
+@[expose] public section
 
 open scoped BigOperators
 noncomputable section

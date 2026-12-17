@@ -1,4 +1,8 @@
-import PSS.Topology.VertexBallTrim
+module
+
+public import PSS.Topology.VertexBallTrim
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology

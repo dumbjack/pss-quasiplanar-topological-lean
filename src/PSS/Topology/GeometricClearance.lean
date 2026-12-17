@@ -1,6 +1,10 @@
-import PSS.Topology.GlobalTraceCharging
-import Mathlib.Topology.MetricSpace.HausdorffDistance
-import Mathlib.Topology.MetricSpace.Thickening
+module
+
+public import PSS.Topology.GlobalTraceCharging
+public import Mathlib.Topology.MetricSpace.HausdorffDistance
+public import Mathlib.Topology.MetricSpace.Thickening
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology

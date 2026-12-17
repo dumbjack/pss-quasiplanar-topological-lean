@@ -1,4 +1,8 @@
-import PSS.Topology.GenericNetworkPerturbation
+module
+
+public import PSS.Topology.GenericNetworkPerturbation
+
+@[expose] public section
 noncomputable section
 namespace PSS.Topology
 

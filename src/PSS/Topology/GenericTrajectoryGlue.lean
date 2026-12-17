@@ -1,5 +1,9 @@
-import PSS.Topology.ConcreteTrajectoryStep
-import PSS.Topology.OrientedSideSystemBridge
+module
+
+public import PSS.Topology.ConcreteTrajectoryStep
+public import PSS.Topology.OrientedSideSystemBridge
+
+@[expose] public section
 
 /-!
 # Generic Trajectory Glue

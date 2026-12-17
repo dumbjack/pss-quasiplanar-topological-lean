@@ -1,5 +1,9 @@
-import PSS.Topology.ActualDistinctSideTraversal
-import PSS.Topology.MeshSideEventFamilies
+module
+
+public import PSS.Topology.ActualDistinctSideTraversal
+public import PSS.Topology.MeshSideEventFamilies
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology

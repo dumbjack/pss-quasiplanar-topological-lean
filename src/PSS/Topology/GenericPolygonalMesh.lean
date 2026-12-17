@@ -1,4 +1,8 @@
-import PSS.Topology.PolygonalCutFiniteness
+module
+
+public import PSS.Topology.PolygonalCutFiniteness
+
+@[expose] public section
 noncomputable section
 namespace PSS.Topology
 

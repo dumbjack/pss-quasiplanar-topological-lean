@@ -1,5 +1,9 @@
-import PSS.Topology.ActualMeshEventOrder
-import PSS.Topology.MeshLinearResources
+module
+
+public import PSS.Topology.ActualMeshEventOrder
+public import PSS.Topology.MeshLinearResources
+
+@[expose] public section
 
 /- Local reconstruction of a parallel module whose original archive was not located. -/
 noncomputable section

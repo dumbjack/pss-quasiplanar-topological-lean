@@ -1,6 +1,10 @@
-import PSS.Topology.Basic
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
+module
+
+public import PSS.Topology.Basic
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+
+@[expose] public section
 
 noncomputable section
 

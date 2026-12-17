@@ -1,6 +1,10 @@
-import PSS.Topology.Basic
-import Mathlib.Topology.Order.IntermediateValue
-import Mathlib.Topology.Algebra.Ring.Real
+module
+
+public import PSS.Topology.Basic
+public import Mathlib.Topology.Order.IntermediateValue
+public import Mathlib.Topology.Algebra.Ring.Real
+
+@[expose] public section
 
 noncomputable section
 

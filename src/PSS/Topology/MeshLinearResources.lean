@@ -1,4 +1,8 @@
-import PSS.Topology.MeshOrientedFaceCount
+module
+
+public import PSS.Topology.MeshOrientedFaceCount
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology

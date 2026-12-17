@@ -1,4 +1,8 @@
-import PSS.Topology.MeshAngularNeighbor
+module
+
+public import PSS.Topology.MeshAngularNeighbor
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology

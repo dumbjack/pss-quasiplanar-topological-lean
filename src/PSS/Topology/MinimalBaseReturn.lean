@@ -1,4 +1,8 @@
-import PSS.Topology.ArcSpliceCutDecrease
+module
+
+public import PSS.Topology.ArcSpliceCutDecrease
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology

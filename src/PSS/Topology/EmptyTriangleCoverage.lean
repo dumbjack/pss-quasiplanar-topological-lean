@@ -1,5 +1,9 @@
-import PSS.Topology.OrientedSideSystemFamily
-import Mathlib.Logic.Relation
+module
+
+public import PSS.Topology.OrientedSideSystemFamily
+public import Mathlib.Logic.Relation
+
+@[expose] public section
 
 namespace PSS.Topology
 

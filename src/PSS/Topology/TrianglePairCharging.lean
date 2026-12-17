@@ -1,6 +1,10 @@
-import PSS.Topology.SuccessorRankMonotonicity
-import PSS.Topology.Charging
-import Mathlib.Data.Fintype.Sum
+module
+
+public import PSS.Topology.SuccessorRankMonotonicity
+public import PSS.Topology.Charging
+public import Mathlib.Data.Fintype.Sum
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology

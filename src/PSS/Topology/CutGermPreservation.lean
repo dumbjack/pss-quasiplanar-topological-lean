@@ -1,4 +1,8 @@
-import PSS.Topology.MinimumReturnSelfAvoidance
+module
+
+public import PSS.Topology.MinimumReturnSelfAvoidance
+
+@[expose] public section
 noncomputable section
 namespace PSS.Topology
 variable {V : Type*} [LinearOrder V] {G : SimpleGraph V}

@@ -1,5 +1,9 @@
-import PSS.Topology.GlobalMeshCoverageAssembly
-import PSS.Topology.EulerResourceBounds
+module
+
+public import PSS.Topology.GlobalMeshCoverageAssembly
+public import PSS.Topology.EulerResourceBounds
+
+@[expose] public section
 
 namespace PSS.Topology
 

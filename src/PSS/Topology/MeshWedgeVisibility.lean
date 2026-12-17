@@ -1,4 +1,8 @@
-import PSS.Topology.MeshGlobalSaturation
+module
+
+public import PSS.Topology.MeshGlobalSaturation
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology

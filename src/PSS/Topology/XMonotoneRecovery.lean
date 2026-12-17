@@ -1,7 +1,11 @@
-import PSS.Topology.Basic
-import PSS.Topology.ErdosSzekeres
-import Mathlib.Topology.Order.IntermediateValue
-import Mathlib.Topology.Algebra.Ring.Real
+module
+
+public import PSS.Topology.Basic
+public import PSS.Topology.ErdosSzekeres
+public import Mathlib.Topology.Order.IntermediateValue
+public import Mathlib.Topology.Algebra.Ring.Real
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology

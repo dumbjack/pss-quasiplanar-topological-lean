@@ -1,5 +1,9 @@
-import PSS.Topology.MeshEulerInstantiation
-import PSS.Topology.MeshLinearResources
+module
+
+public import PSS.Topology.MeshEulerInstantiation
+public import PSS.Topology.MeshLinearResources
+
+@[expose] public section
 
 /-!
 # Generic Mesh Budget Glue

@@ -1,5 +1,9 @@
-import PSS.Topology.FiniteIntersectionRedrawing
-import PSS.Topology.FiniteCutEventOrder
+module
+
+public import PSS.Topology.FiniteIntersectionRedrawing
+public import PSS.Topology.FiniteCutEventOrder
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology

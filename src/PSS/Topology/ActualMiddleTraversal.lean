@@ -1,4 +1,8 @@
-import PSS.Topology.NormalizedBoundaryPhases
+module
+
+public import PSS.Topology.NormalizedBoundaryPhases
+
+@[expose] public section
 noncomputable section
 namespace PSS.Topology
 variable {V : Type*} [LinearOrder V] [Fintype V] {G : SimpleGraph V}

@@ -1,5 +1,9 @@
-import PSS.Topology.EmptyTriangleCoverage
-import PSS.Topology.MeshLinearResources
+module
+
+public import PSS.Topology.EmptyTriangleCoverage
+public import PSS.Topology.MeshLinearResources
+
+@[expose] public section
 
 namespace PSS.Topology
 

@@ -1,4 +1,8 @@
-import PSS.Topology.SimultaneousCoreClearance
+module
+
+public import PSS.Topology.SimultaneousCoreClearance
+
+@[expose] public section
 open unitInterval
 noncomputable section
 namespace PSS.Topology

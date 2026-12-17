@@ -1,4 +1,8 @@
-import PSS.Topology.GlobalTraceCharging
+module
+
+public import PSS.Topology.GlobalTraceCharging
+
+@[expose] public section
 
 namespace PSS.Topology
 namespace PairResources

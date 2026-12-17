@@ -1,4 +1,8 @@
-import PSS.Topology.GlobalGenericTriangles
+module
+
+public import PSS.Topology.GlobalGenericTriangles
+
+@[expose] public section
 noncomputable section
 namespace PSS.Topology
 

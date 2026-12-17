@@ -1,7 +1,11 @@
-import PSS.Topology.ActualGapSideEvents
-import PSS.Topology.ActualTrianglePassageOrders
-import PSS.Topology.TriangleSidePairChart
-import PSS.Topology.MeshSideEventFamilies
+module
+
+public import PSS.Topology.ActualGapSideEvents
+public import PSS.Topology.ActualTrianglePassageOrders
+public import PSS.Topology.TriangleSidePairChart
+public import PSS.Topology.MeshSideEventFamilies
+
+@[expose] public section
 set_option maxHeartbeats 600000
 
 noncomputable section

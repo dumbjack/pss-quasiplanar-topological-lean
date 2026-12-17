@@ -1,4 +1,8 @@
-import PSS.Topology.GenericPolygonalMesh
+module
+
+public import PSS.Topology.GenericPolygonalMesh
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology

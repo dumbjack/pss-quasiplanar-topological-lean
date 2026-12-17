@@ -1,4 +1,8 @@
-import PSS.Topology.CutGermPreservation
+module
+
+public import PSS.Topology.CutGermPreservation
+
+@[expose] public section
 noncomputable section
 namespace PSS.Topology
 variable {V : Type*} [LinearOrder V] {G : SimpleGraph V}

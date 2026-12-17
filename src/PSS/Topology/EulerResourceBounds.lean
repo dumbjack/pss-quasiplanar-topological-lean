@@ -1,5 +1,9 @@
-import PSS.Topology.GlobalTraceCharging
-import Mathlib.Data.Fintype.Prod
+module
+
+public import PSS.Topology.GlobalTraceCharging
+public import Mathlib.Data.Fintype.Prod
+
+@[expose] public section
 
 namespace PSS.Topology
 

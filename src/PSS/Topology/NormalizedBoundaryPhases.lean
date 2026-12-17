@@ -1,4 +1,8 @@
-import PSS.Topology.TrianglePathIntervals
+module
+
+public import PSS.Topology.TrianglePathIntervals
+
+@[expose] public section
 noncomputable section
 namespace PSS.Topology
 

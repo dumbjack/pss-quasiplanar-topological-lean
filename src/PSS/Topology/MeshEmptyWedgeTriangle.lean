@@ -1,4 +1,8 @@
-import PSS.Topology.MeshWedgeVisibility
+module
+
+public import PSS.Topology.MeshWedgeVisibility
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology

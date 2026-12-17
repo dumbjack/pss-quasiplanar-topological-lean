@@ -1,6 +1,10 @@
-import Mathlib.Analysis.SpecialFunctions.Complex.Circle
-import Mathlib.Topology.Homotopy.Lifting
-import Mathlib.Topology.Covering.FundamentalGroupCircle
+module
+
+public import Mathlib.Analysis.SpecialFunctions.Complex.Circle
+public import Mathlib.Topology.Homotopy.Lifting
+public import Mathlib.Topology.Covering.FundamentalGroupCircle
+
+@[expose] public section
 
 open unitInterval
 noncomputable section

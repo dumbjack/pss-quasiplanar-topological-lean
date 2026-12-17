@@ -1,4 +1,8 @@
-import PSS.Topology.Basic
+module
+
+public import PSS.Topology.Basic
+
+@[expose] public section
 
 noncomputable section
 

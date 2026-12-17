@@ -1,4 +1,8 @@
-import PSS.Topology.HorizontalLuneShortcut
+module
+
+public import PSS.Topology.HorizontalLuneShortcut
+
+@[expose] public section
 open unitInterval
 
 noncomputable section

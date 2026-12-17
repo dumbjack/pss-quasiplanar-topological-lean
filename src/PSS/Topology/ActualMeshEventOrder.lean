@@ -1,4 +1,8 @@
-import PSS.Topology.NormalizedMeshSetup
+module
+
+public import PSS.Topology.NormalizedMeshSetup
+
+@[expose] public section
 noncomputable section
 namespace PSS.Topology
 

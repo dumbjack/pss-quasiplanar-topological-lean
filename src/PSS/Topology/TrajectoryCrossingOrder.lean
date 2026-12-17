@@ -1,5 +1,9 @@
-import PSS.Topology.CrossingOrders
-import PSS.Topology.XMonotoneRecovery
+module
+
+public import PSS.Topology.CrossingOrders
+public import PSS.Topology.XMonotoneRecovery
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology

@@ -1,4 +1,8 @@
-import PSS.Topology.MinimalBaseReturn
+module
+
+public import PSS.Topology.MinimalBaseReturn
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology

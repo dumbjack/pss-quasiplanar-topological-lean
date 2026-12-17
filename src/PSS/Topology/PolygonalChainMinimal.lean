@@ -1,4 +1,8 @@
-import PSS.Topology.PolygonalClearance
+module
+
+public import PSS.Topology.PolygonalClearance
+
+@[expose] public section
 open unitInterval
 noncomputable section
 namespace PSS.Topology

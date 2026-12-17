@@ -1,4 +1,8 @@
-import PSS.Topology.TrianglePairCharging
+module
+
+public import PSS.Topology.TrianglePairCharging
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology

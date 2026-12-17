@@ -1,4 +1,8 @@
-import PSS.Topology.LuneExcursions
+module
+
+public import PSS.Topology.LuneExcursions
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology

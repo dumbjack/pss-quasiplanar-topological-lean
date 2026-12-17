@@ -1,4 +1,8 @@
-import PSS.Topology.FiniteLineGenericity
+module
+
+public import PSS.Topology.FiniteLineGenericity
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology

@@ -1,4 +1,8 @@
-import PSS.Topology.HorizontalReturnRealization
+module
+
+public import PSS.Topology.HorizontalReturnRealization
+
+@[expose] public section
 open unitInterval
 noncomputable section
 namespace PSS.Topology

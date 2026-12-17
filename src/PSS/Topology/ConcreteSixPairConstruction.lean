@@ -1,5 +1,9 @@
-import PSS.Topology.ActualFaceSixPairBridge
-import PSS.Topology.ActualPassagePairBundle
+module
+
+public import PSS.Topology.ActualFaceSixPairBridge
+public import PSS.Topology.ActualPassagePairBundle
+
+@[expose] public section
 
 namespace PSS.Topology.ConcreteSixPairConstruction
 

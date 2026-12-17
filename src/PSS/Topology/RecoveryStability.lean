@@ -1,4 +1,8 @@
-import PSS.Topology.ErdosSzekeres
+module
+
+public import PSS.Topology.ErdosSzekeres
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology.TwoOrderCrossingSystem

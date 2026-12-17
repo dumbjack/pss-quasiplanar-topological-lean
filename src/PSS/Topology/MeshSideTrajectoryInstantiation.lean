@@ -1,5 +1,9 @@
-import PSS.Topology.OrientedSideSystemBridge
-import PSS.Topology.TriangleDivergenceUnified
+module
+
+public import PSS.Topology.OrientedSideSystemBridge
+public import PSS.Topology.TriangleDivergenceUnified
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology

@@ -1,4 +1,8 @@
-import PSS.Topology.PlacedChainGeometry
+module
+
+public import PSS.Topology.PlacedChainGeometry
+
+@[expose] public section
 noncomputable section
 namespace PSS.Topology
 

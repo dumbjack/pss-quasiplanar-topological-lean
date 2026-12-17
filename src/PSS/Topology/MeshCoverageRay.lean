@@ -1,4 +1,8 @@
-import PSS.Topology.MeshLeftTriangle
+module
+
+public import PSS.Topology.MeshLeftTriangle
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology

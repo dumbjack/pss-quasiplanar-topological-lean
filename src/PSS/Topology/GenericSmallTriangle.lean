@@ -1,4 +1,8 @@
-import PSS.Topology.TriangleRayExit
+module
+
+public import PSS.Topology.TriangleRayExit
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology

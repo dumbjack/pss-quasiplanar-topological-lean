@@ -1,5 +1,9 @@
-import PSS.Topology.GenericTrajectoryGlue
-import PSS.Topology.ConcreteTrajectoryStep
+module
+
+public import PSS.Topology.GenericTrajectoryGlue
+public import PSS.Topology.ConcreteTrajectoryStep
+
+@[expose] public section
 
 namespace PSS.Topology
 

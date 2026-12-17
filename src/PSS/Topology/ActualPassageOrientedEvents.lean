@@ -1,4 +1,8 @@
-import PSS.Topology.ActualPassageCommonSubset
+module
+
+public import PSS.Topology.ActualPassageCommonSubset
+
+@[expose] public section
 
 set_option maxHeartbeats 600000
 

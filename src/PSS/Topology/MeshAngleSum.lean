@@ -1,4 +1,8 @@
-import PSS.Topology.MeshFaceCoverage
+module
+
+public import PSS.Topology.MeshFaceCoverage
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology

@@ -1,8 +1,12 @@
-import PSS.Topology.EulerResourceBounds
-import PSS.Topology.TraceConstruction
-import PSS.Topology.OrientedSideSystemBridge
-import PSS.Topology.EmptyTriangleCoverage
-import PSS.Topology.TriangleDivergenceUnified
+module
+
+public import PSS.Topology.EulerResourceBounds
+public import PSS.Topology.TraceConstruction
+public import PSS.Topology.OrientedSideSystemBridge
+public import PSS.Topology.EmptyTriangleCoverage
+public import PSS.Topology.TriangleDivergenceUnified
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology

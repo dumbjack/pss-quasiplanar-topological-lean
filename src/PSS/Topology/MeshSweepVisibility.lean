@@ -1,4 +1,8 @@
-import PSS.Topology.MeshSweepGeometry
+module
+
+public import PSS.Topology.MeshSweepGeometry
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology

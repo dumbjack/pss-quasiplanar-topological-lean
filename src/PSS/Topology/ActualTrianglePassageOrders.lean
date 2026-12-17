@@ -1,6 +1,10 @@
-import PSS.Topology.TriangleWedgeCrossing
-import PSS.Topology.XMonotoneRecovery
-import PSS.Topology.CrossingOrders
+module
+
+public import PSS.Topology.TriangleWedgeCrossing
+public import PSS.Topology.XMonotoneRecovery
+public import PSS.Topology.CrossingOrders
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology

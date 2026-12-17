@@ -1,6 +1,10 @@
-import PSS.Topology.ActualGapSideEvents
-import PSS.Topology.FiniteLineGenericity
-import PSS.Topology.MeshLinearResources
+module
+
+public import PSS.Topology.ActualGapSideEvents
+public import PSS.Topology.FiniteLineGenericity
+public import PSS.Topology.MeshLinearResources
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology

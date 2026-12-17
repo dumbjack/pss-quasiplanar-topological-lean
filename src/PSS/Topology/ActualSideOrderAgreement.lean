@@ -1,5 +1,9 @@
-import PSS.Topology.TrajectoryPairOrder
-import PSS.Topology.OrientedSideSystemBridge
+module
+
+public import PSS.Topology.TrajectoryPairOrder
+public import PSS.Topology.OrientedSideSystemBridge
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology.ActualSideOrderAgreement

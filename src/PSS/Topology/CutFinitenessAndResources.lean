@@ -1,7 +1,11 @@
-import PSS.Topology.ArcIntervalTransport
-import PSS.Topology.Reparametrization
-import PSS.Topology.Charging
-import Mathlib.Topology.DiscreteSubset
+module
+
+public import PSS.Topology.ArcIntervalTransport
+public import PSS.Topology.Reparametrization
+public import PSS.Topology.Charging
+public import Mathlib.Topology.DiscreteSubset
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology

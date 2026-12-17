@@ -1,7 +1,11 @@
-import PSS.Topology.NormalizedMeshSetup
-import PSS.Topology.ActualDistinctSideTraversal
-import PSS.Topology.MeshLinearResources
-import PSS.Topology.MeshFaceCoverage
+module
+
+public import PSS.Topology.NormalizedMeshSetup
+public import PSS.Topology.ActualDistinctSideTraversal
+public import PSS.Topology.MeshLinearResources
+public import PSS.Topology.MeshFaceCoverage
+
+@[expose] public section
 
 set_option maxHeartbeats 600000
 
@@ -55,7 +59,7 @@ private theorem mem_closedTriangle_nonneg_dets {A B C' z : Point}
   · have : 0 ≤ triangleDet C' A z / triangleDet A B C' := hc.1 ▸ h1
     exact ((div_nonneg_iff.mp this).resolve_right (fun h => by linarith [h.2])).1
 
-private theorem triangleDet_linear_combo_outer (P Q z : Point) :
+theorem triangleDet_linear_combo_outer (P Q z : Point) :
     let A := ctx.T.A none
     let B := ctx.T.B none
     let H := ctx.T.H none
@@ -471,7 +475,7 @@ theorem hole_emptyFace (v : V) (r : Fin 3) :
   · exact h0.cyclic ctx.T
   · exact (h0.cyclic ctx.T).cyclic ctx.T
 
-private theorem exists_positive_corner_of_not_outer (q : ctx.DSide)
+theorem exists_positive_corner_of_not_outer (q : ctx.DSide)
     (ho : ¬ q.isOuterHoleExit) :
     ∃ k : Corner (V := V),
       0 < triangleDet (ctx.T.corner q.i) (ctx.T.corner q.j) (ctx.T.corner k) := by
@@ -557,7 +561,7 @@ private theorem exists_positive_corner_of_not_outer (q : ctx.DSide)
   · exact ho ⟨1, hi_eq, hj_eq⟩
   · exact hne rfl
 
-private theorem left_triangle_unique_exists (q : ctx.DSide) (ho : ¬ q.isOuterHoleExit) :
+theorem left_triangle_unique_exists (q : ctx.DSide) (ho : ¬ q.isOuterHoleExit) :
     ∃! k : Corner (V := V), ctx.T.EmptyFace ctx.M q.i q.j k := by
   obtain ⟨k, hk, huniq⟩ := ctx.T.exists_unique_left_triangle ctx.M
     ctx.hB ctx.hM ctx.hsub ctx.hcompat ctx.hmax q.i q.j q.ne q.mem

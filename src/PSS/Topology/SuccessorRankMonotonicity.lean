@@ -1,5 +1,9 @@
-import PSS.Topology.RecoveryStability
-import PSS.Topology.WalkOrderBridge
+module
+
+public import PSS.Topology.RecoveryStability
+public import PSS.Topology.WalkOrderBridge
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology.TwoOrderCrossingSystem

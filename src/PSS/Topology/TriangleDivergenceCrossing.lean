@@ -1,4 +1,8 @@
-import PSS.Topology.TriangleWedgeCrossing
+module
+
+public import PSS.Topology.TriangleWedgeCrossing
+
+@[expose] public section
 
 set_option maxHeartbeats 600000
 

@@ -1,5 +1,9 @@
-import PSS.Topology.ActualSideOrderAgreement
-import PSS.Topology.PairResourcesAssembly
+module
+
+public import PSS.Topology.ActualSideOrderAgreement
+public import PSS.Topology.PairResourcesAssembly
+
+@[expose] public section
 
 namespace PSS.Topology.ActualPassagePairBundle
 

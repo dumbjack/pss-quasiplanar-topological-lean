@@ -1,4 +1,8 @@
-import PSS.Topology.GeometricClearance
+module
+
+public import PSS.Topology.GeometricClearance
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology

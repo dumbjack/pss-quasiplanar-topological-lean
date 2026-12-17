@@ -1,4 +1,8 @@
-import PSS.Topology.SimpleChainVertexRays
+module
+
+public import PSS.Topology.SimpleChainVertexRays
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology

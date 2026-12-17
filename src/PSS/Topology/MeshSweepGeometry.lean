@@ -1,4 +1,8 @@
-import PSS.Topology.MeshFirstRayHit
+module
+
+public import PSS.Topology.MeshFirstRayHit
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology

@@ -1,6 +1,10 @@
-import Mathlib.Order.Hom.Basic
-import Mathlib.Basic.Real.Basic
-import Mathlib.Order.Fin.Basic
+module
+
+public import Mathlib.Order.Hom.Basic
+public import Mathlib.Basic.Real.Basic
+public import Mathlib.Order.Fin.Basic
+
+@[expose] public section
 
 namespace PSS.Topology
 

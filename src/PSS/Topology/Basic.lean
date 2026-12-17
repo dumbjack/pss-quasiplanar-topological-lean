@@ -1,6 +1,10 @@
-import Mathlib.Basic.Real.Basic
-import Mathlib.Topology.MetricSpace.Basic
-import Mathlib.Combinatorics.SimpleGraph.Basic
+module
+
+public import Mathlib.Basic.Real.Basic
+public import Mathlib.Topology.MetricSpace.Basic
+public import Mathlib.Combinatorics.SimpleGraph.Basic
+
+@[expose] public section
 
 noncomputable section
 

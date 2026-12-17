@@ -1,4 +1,8 @@
-import PSS.Topology.CutFinitenessAndResources
+module
+
+public import PSS.Topology.CutFinitenessAndResources
+
+@[expose] public section
 /- Local reconstruction: original parallel module missing from archive.
    Only required interface and proved finite event facts are supplied. -/
 noncomputable section

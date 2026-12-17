@@ -1,4 +1,8 @@
-import PSS.Topology.AffineTriangleChart
+module
+
+public import PSS.Topology.AffineTriangleChart
+
+@[expose] public section
 open unitInterval
 noncomputable section
 namespace PSS.Topology

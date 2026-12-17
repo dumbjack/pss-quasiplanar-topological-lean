@@ -1,4 +1,8 @@
-import PSS.Topology.MeshVertexAngleBudgetLite
+module
+
+public import PSS.Topology.MeshVertexAngleBudgetLite
+
+@[expose] public section
 noncomputable section
 namespace PSS.Topology
 

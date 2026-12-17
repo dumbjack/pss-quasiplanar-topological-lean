@@ -1,5 +1,9 @@
-import PSS.Topology.GenericMeshBudgetGlue
-import PSS.Topology.MeshEulerInstantiation
+module
+
+public import PSS.Topology.GenericMeshBudgetGlue
+public import PSS.Topology.MeshEulerInstantiation
+
+@[expose] public section
 
 namespace PSS.Topology
 

@@ -1,8 +1,12 @@
-import Mathlib.Combinatorics.SimpleGraph.Finite
-import PSS.Topology.ActualPairResources
-import PSS.Topology.NormalizedMeshSetup
-import PSS.Topology.OrderedActualTraversal
-import PSS.Topology.GlobalTraceCharging
+module
+
+public import Mathlib.Combinatorics.SimpleGraph.Finite
+public import PSS.Topology.ActualPairResources
+public import PSS.Topology.NormalizedMeshSetup
+public import PSS.Topology.OrderedActualTraversal
+public import PSS.Topology.GlobalTraceCharging
+
+@[expose] public section
 
 set_option maxHeartbeats 600000
 
@@ -18,14 +22,14 @@ variable {V : Type*} [LinearOrder V] [Fintype V] {G : SimpleGraph V}
   {D : Drawing G} {C : ∀ e, (D.curve e).SimpleChain} {F : Set Point}
   (ctx : NormalizedMeshCtx D C F)
 
-private lemma hit_ext {a b : ctx.Hit} (h1 : a.1 = b.1) (h2 : a.2.val = b.2.val) : a = b := by
+lemma hit_ext {a b : ctx.Hit} (h1 : a.1 = b.1) (h2 : a.2.val = b.2.val) : a = b := by
   rcases a with ⟨e₁, j₁⟩
   rcases b with ⟨e₂, j₂⟩
   dsimp only at h1 h2
   subst h1
   exact congrArg (Sigma.mk e₁) (Fin.ext h2)
 
-private lemma successorCurve_congr
+lemma successorCurve_congr
     {q₁ q₂ : ctx.DSide} {h₁ h₂ : ctx.Hit}
     {hq₁ : ctx.onSide q₁ h₁} {hq₂ : ctx.onSide q₂ h₂} {b : Edge G}
     (hqeq : q₁ = q₂) (hheq : h₁ = h₂)

@@ -1,0 +1,6 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": ["PSS.Topology.quasiplanar_edge_bound"],
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"]
+}

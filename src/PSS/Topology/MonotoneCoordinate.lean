@@ -1,6 +1,10 @@
-import PSS.Topology.XMonotoneRecovery
-import Mathlib.Topology.Homeomorph.Lemmas
-import Mathlib.Topology.Order.Compact
+module
+
+public import PSS.Topology.XMonotoneRecovery
+public import Mathlib.Topology.Homeomorph.Lemmas
+public import Mathlib.Topology.Order.Compact
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology

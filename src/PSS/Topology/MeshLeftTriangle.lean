@@ -1,4 +1,8 @@
-import PSS.Topology.MeshSweepVisibility
+module
+
+public import PSS.Topology.MeshSweepVisibility
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology

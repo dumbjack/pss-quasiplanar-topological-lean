@@ -1,8 +1,12 @@
-import PSS.Topology.ActualTrianglePassageFamily
-import PSS.Topology.ActualTrianglePassageOrders
-import PSS.Topology.TriangleSidePairChart
-import PSS.Topology.OrderedGapSeparation
-import PSS.Topology.MeshSideEventFamilies
+module
+
+public import PSS.Topology.ActualTrianglePassageFamily
+public import PSS.Topology.ActualTrianglePassageOrders
+public import PSS.Topology.TriangleSidePairChart
+public import PSS.Topology.OrderedGapSeparation
+public import PSS.Topology.MeshSideEventFamilies
+
+@[expose] public section
 
 set_option maxHeartbeats 600000
 
@@ -14,7 +18,7 @@ variable {D : Drawing G} {C : ∀ e, (D.curve e).SimpleChain} {F : Set Point}
 namespace GenericTriangleSystem
 variable (T : GenericTriangleSystem D C F)
 
-private theorem meshSideEvent_cast_edge
+theorem meshSideEvent_cast_edge
     (M : Set (Set Point)) (hsub : M ⊆ T.candidateSegments)
     (X : FiniteCutDrawing G (meshCuts M)) (s t : M) (d : Fin 2)
     (hst : s = t) (x : T.MeshSideEvent M hsub X s d) :
@@ -22,7 +26,7 @@ private theorem meshSideEvent_cast_edge
   cases hst
   rfl
 
-private theorem meshSideEvent_cast_edgeParam
+theorem meshSideEvent_cast_edgeParam
     (M : Set (Set Point)) (hsub : M ⊆ T.candidateSegments)
     (X : FiniteCutDrawing G (meshCuts M)) (s t : M) (d : Fin 2)
     (hst : s = t) (x : T.MeshSideEvent M hsub X s d) :
@@ -31,7 +35,7 @@ private theorem meshSideEvent_cast_edgeParam
   cases hst
   rfl
 
-private theorem meshSideEvent_cast_point
+theorem meshSideEvent_cast_point
     (M : Set (Set Point)) (hsub : M ⊆ T.candidateSegments)
     (X : FiniteCutDrawing G (meshCuts M)) (s t : M) (d : Fin 2)
     (hst : s = t) (x : T.MeshSideEvent M hsub X s d) :

@@ -1,5 +1,9 @@
-import PSS.Topology.OrientedSideSystemFamily
-import PSS.Topology.TrajectoryPairOrder
+module
+
+public import PSS.Topology.OrientedSideSystemFamily
+public import PSS.Topology.TrajectoryPairOrder
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology.GenericTriangleSystem

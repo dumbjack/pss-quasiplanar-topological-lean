@@ -1,4 +1,8 @@
-import PSS.Topology.TrianglePerturbation
+module
+
+public import PSS.Topology.TrianglePerturbation
+
+@[expose] public section
 noncomputable section
 namespace PSS.Topology
 

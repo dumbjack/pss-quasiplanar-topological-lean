@@ -1,4 +1,8 @@
-import PSS.Topology.MeshAngleSum
+module
+
+public import PSS.Topology.MeshAngleSum
+
+@[expose] public section
 
 noncomputable section
 namespace PSS.Topology

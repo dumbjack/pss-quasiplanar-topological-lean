@@ -1,0 +1,17 @@
+# leanchecker --verbose summary (2026-12-17, UTC+8)
+# Toolchain: Lean 4.36.0 (611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9), arm64-apple-darwin24.6.0
+# Mathlib: fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+# Policy: RULES_P0.md P0-2 (on-demand on final root theorem module and core bridge/adapter modules; not full dependency-tree replay)
+
+PSS.Topology.Basic: rc=0 dt=12.76s log=Verified/leanchecker_Basic.log
+PSS.Topology.GlobalTraceCharging: rc=0 dt=9.10s log=Verified/leanchecker_GlobalTraceCharging.log
+PSS.Topology.NormalizedMeshSetup: rc=0 dt=10.68s log=Verified/leanchecker_NormalizedMeshSetup.log
+PSS.Topology.OrderedActualTraversal: rc=0 dt=9.14s log=Verified/leanchecker_OrderedActualTraversal.log
+PSS.Topology.DirectedMeshGeometry: rc=0 dt=11.28s log=Verified/leanchecker_DirectedMeshGeometry.log
+PSS.Topology.DirectedMeshStep: rc=0 dt=9.35s log=Verified/leanchecker_DirectedMeshStep.log
+PSS.Topology.DirectedTrajectorySystem: rc=0 dt=9.05s log=Verified/leanchecker_DirectedTrajectorySystem.log
+PSS.Topology.ActualPairResources: rc=0 dt=9.16s log=Verified/leanchecker_ActualPairResources.log
+PSS.Topology.UnconditionalTheorem11: rc=0 dt=11s log=Verified/leanchecker_UnconditionalTheorem11.log
+
+# Honest record of attempted umbrella-prefix invocation (not counted as PASS):
+PSS (umbrella prefix): rc=139 (Segmentation fault: 11) dt=581s log=Verified/leanchecker_PSS.log

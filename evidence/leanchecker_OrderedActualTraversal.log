@@ -1,0 +1,3 @@
+COMMAND leanchecker --verbose PSS.Topology.OrderedActualTraversal
+EXIT 0
+replaying PSS.Topology.OrderedActualTraversal

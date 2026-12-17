@@ -1,0 +1,807 @@
+{
+  "schema": "prove2me.local_claim.v1.0",
+  "project": "pss-quasiplanar-topological-lean",
+  "paper": "arXiv:2611.21416 (Theorem 1.1, general topological k-quasiplanar O(k^2 n))",
+  "updated_at": "2026-12-17T17:16:00+08:00",
+  "sync_policy": "LOCAL_ONLY_NO_DRIVE_UPLOAD",
+  "leanchecker_policy": "P0-2_ON_DEMAND_NOT_PER_MODULE",
+  "toolchain": {
+    "lean": "4.36.0",
+    "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "platform": "arm64-apple-darwin24.6.0"
+  },
+  "baseline_imports": [
+    "PSS_Round14_Local_G62_recovery_verified.zip",
+    "PSS_Topological_G63_F05_OrderedGapSeparation_PARTIAL_verified_20261213.zip",
+    "PSS_Topological_G63_F06_ActualTrianglePassageExtraction_PARTIAL_verified_20261213.zip",
+    "PSS_Topological_G63_F07_ActualPassageSidePairData_PARTIAL_verified_20261213.zip",
+    "PSS_Topological_G63_F08_OrientedPassageEvents_PARTIAL_verified_20261213.zip",
+    "PSS_Topological_G63_F09_OrientedSideSystemFamily_PARTIAL_verified_20261213.zip"
+  ],
+  "overall_status": "VERIFIED_LOCAL",
+  "compilation": {
+    "root_target": "PSS",
+    "modules_built": 127,
+    "modules_failed": 0,
+    "unconditional_theorem11_closure_modules": 90,
+    "elapsed_seconds_incremental": 4.12,
+    "new_and_root_warnings": 0,
+    "total_compile_log_warnings": 181,
+    "warning_files_count": 61,
+    "forbidden_scan_files": 126,
+    "forbidden_scan_hits": 0,
+    "forbidden_scan_all_lean_files": 204,
+    "forbidden_scan_all_lean_hits": 0,
+    "extra_attr_grep_hits": 0,
+    "notes": "All 127 compile logs end with EXIT 0. All 5 new closing modules (T009-a..e) and root PSS have 0 errors and 0 warnings. The 181 warnings are pre-existing upstream linter warnings (0 sorry/admit/unsafe/error)."
+  },
+  "axiom_audit_tip": {
+    "module": "PSS.Topology.UnconditionalTheorem11",
+    "script": "Verified/AxiomAudit_UnconditionalTheorem11.lean",
+    "log": "Verified/axiom_audit_unconditional_theorem11.log",
+    "exit_code": 0,
+    "declarations": {
+      "PSS.Topology.topological_quasiplanar_108_k2_n": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PSS.Topology.edgeCount_eq_card_edgeFinset": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PSS.Topology.topological_quasiplanar_108_k2_n_edgeFinset": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PSS.Topology.topological_quasiplanar_180_k2_n": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PSS.Topology.topological_quasiplanar_uniform_O_k2_n": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PSS.Topology.topological_quasiplanar_O_k2_n": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PSS.Topology.topological_quasiplanar_small_k": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PSS.Topology.NormalizedMeshCtx.edgeCount_le_108_k2_n": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PSS.Topology.NormalizedMeshCtx.actualPairResources": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PSS.Topology.NormalizedMeshCtx.actualTrace": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  },
+  "leanchecker_local": {
+    "policy": "P0-2_ON_DEMAND_FINAL_AND_CORE_ADAPTERS",
+    "status": "PASS_CORE_9_OF_9",
+    "summary_log": "Verified/leanchecker_summary_t009.log",
+    "passed_modules": {
+      "PSS.Topology.Basic": {
+        "rc": 0,
+        "dt_seconds": 12.76,
+        "log": "Verified/leanchecker_Basic.log"
+      },
+      "PSS.Topology.GlobalTraceCharging": {
+        "rc": 0,
+        "dt_seconds": 9.1,
+        "log": "Verified/leanchecker_GlobalTraceCharging.log"
+      },
+      "PSS.Topology.NormalizedMeshSetup": {
+        "rc": 0,
+        "dt_seconds": 10.68,
+        "log": "Verified/leanchecker_NormalizedMeshSetup.log"
+      },
+      "PSS.Topology.OrderedActualTraversal": {
+        "rc": 0,
+        "dt_seconds": 9.14,
+        "log": "Verified/leanchecker_OrderedActualTraversal.log"
+      },
+      "PSS.Topology.DirectedMeshGeometry": {
+        "rc": 0,
+        "dt_seconds": 11.28,
+        "log": "Verified/leanchecker_DirectedMeshGeometry.log"
+      },
+      "PSS.Topology.DirectedMeshStep": {
+        "rc": 0,
+        "dt_seconds": 9.35,
+        "log": "Verified/leanchecker_DirectedMeshStep.log"
+      },
+      "PSS.Topology.DirectedTrajectorySystem": {
+        "rc": 0,
+        "dt_seconds": 9.05,
+        "log": "Verified/leanchecker_DirectedTrajectorySystem.log"
+      },
+      "PSS.Topology.ActualPairResources": {
+        "rc": 0,
+        "dt_seconds": 9.16,
+        "log": "Verified/leanchecker_ActualPairResources.log"
+      },
+      "PSS.Topology.UnconditionalTheorem11": {
+        "rc": 0,
+        "dt_seconds": 11,
+        "log": "Verified/leanchecker_UnconditionalTheorem11.log"
+      }
+    },
+    "umbrella_prefix_attempt": {
+      "target": "PSS",
+      "rc": 139,
+      "signal": "SIGSEGV (11)",
+      "dt_seconds": 581,
+      "log": "Verified/leanchecker_PSS.log",
+      "counted_as_pass": false,
+      "note": "PSS.lean is an import-only umbrella module; invoking leanchecker with prefix PSS hit SIGSEGV after 581s. Per RULES_P0.md P0-2, individual final theorem and core adapter modules are checked instead (9/9 rc=0). The remaining 81 upstream modules in the 90-module closure were compiled cleanly by Lean 4.36.0 (EXIT 0) and transitively audited by #print axioms; 8 of them were also replayed during G62."
+    }
+  },
+  "open_obligations": [],
+  "separate_completed_track": "Strictly separate from the straight-line geometric track (8kn + k=3 10|V|); not conflated here.",
+  "local_increments": [
+    {
+      "id": "G63-F10",
+      "module": "PSS.Topology.TrajectoryCrossingOrder",
+      "status": "VERIFIED_LOCAL",
+      "forbidden_hits": 0,
+      "axiom_audit_log": "Verified/axiom_audit_f10.log",
+      "declarations": [
+        "PSS.Topology.TrajPath.key_reversal_forces_divergence",
+        "PSS.Topology.TrajPath.two_sided_inversion_forces_divergence",
+        "PSS.Topology.TwoSidedTrajectorySystem.toTwoOrderCrossingSystem"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "G63-F11",
+      "module": "PSS.Topology.TrajectoryPairOrder",
+      "status": "VERIFIED_LOCAL",
+      "forbidden_hits": 0,
+      "axiom_audit_log": "Verified/axiom_audit_f11.log",
+      "declarations": [
+        "PSS.Topology.TwoSidedTrajectorySystem.rightRank_iff_of_continuation",
+        "PSS.Topology.TwoSidedTrajectorySystem.leftRank_iff_of_continuation",
+        "PSS.Topology.TwoSidedTrajectorySystem.paperPairCondition_caseA",
+        "PSS.Topology.TwoSidedTrajectorySystem.paperPairCondition_caseB"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "G63-F12",
+      "module": "PSS.Topology.TriangleDivergenceCrossing",
+      "status": "VERIFIED_LOCAL",
+      "forbidden_hits": 0,
+      "axiom_audit_log": "Verified/axiom_audit_f12.log",
+      "declarations": [
+        "PSS.Topology.triangle_AB_to_BC_and_AC_meet",
+        "PSS.Topology.triangle_AB_to_C_and_AC_meet"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "G63-F13",
+      "module": "PSS.Topology.TriangleDivergenceAll",
+      "status": "VERIFIED_LOCAL",
+      "forbidden_hits": 0,
+      "axiom_audit_log": "Verified/axiom_audit_f13.log",
+      "declarations": [
+        "PSS.Topology.triangle_AB_to_AC_reversed_meet",
+        "PSS.Topology.triangle_AB_to_BC_reversed_meet"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "T004-F14a",
+      "module": "PSS.Topology.TriangleDivergenceUnified",
+      "status": "VERIFIED_LOCAL",
+      "forbidden_hits": 0,
+      "axiom_audit_log": "Verified/axiom_audit_f14a.log",
+      "declarations": [
+        "PSS.Topology.triangle_divergence_forces_interiorMeet",
+        "PSS.Topology.triangle_divergence_forces_interiorMeet_symm"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "T004-F14b",
+      "module": "PSS.Topology.OrientedSideSystemBridge",
+      "status": "VERIFIED_LOCAL",
+      "forbidden_hits": 0,
+      "axiom_audit_log": "Verified/axiom_audit_f14b.log",
+      "declarations": [
+        "PSS.Topology.GenericTriangleSystem.OrientedTrajectorySystemFamily.toOrientedSideSystemFamily",
+        "PSS.Topology.GenericTriangleSystem.pairRank_protocols_of_continuation",
+        "PSS.Topology.GenericTriangleSystem.pairRank_protocols_of_rank_eq"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "T004-F15",
+      "module": "PSS.Topology.TraceConstruction",
+      "status": "VERIFIED_LOCAL",
+      "forbidden_hits": 0,
+      "axiom_audit_log": "Verified/axiom_audit_f15.log",
+      "declarations": [
+        "PSS.Topology.PairResources.mkTraceFromEvents",
+        "PSS.Topology.PairResources.edge_bound_of_eventTraces"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "T002-Local",
+      "module": "PSS.Topology.EmptyTriangleCoverage",
+      "status": "VERIFIED_LOCAL",
+      "forbidden_hits": 0,
+      "axiom_audit_log": "Verified/axiom_audit_t002.log",
+      "declarations": [
+        "PSS.Topology.orientedSide_flip_involutive",
+        "PSS.Topology.orientedSide_flip_ne_self",
+        "PSS.Topology.three_mul_face_card_le_orientedSide_card",
+        "PSS.Topology.eq_univ_of_nonempty_closed_connected"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "T003-Local",
+      "module": "PSS.Topology.EulerResourceBounds",
+      "status": "VERIFIED_LOCAL",
+      "forbidden_hits": 0,
+      "axiom_audit_log": "Verified/axiom_audit_t003.log",
+      "declarations": [
+        "PSS.Topology.euler_face_bound",
+        "PSS.Topology.euler_edge_bound",
+        "PSS.Topology.paper_edge_bound_from_euler_resources",
+        "PSS.Topology.paper_edge_bound_from_tight_triangulation"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "T004-F14c",
+      "module": "PSS.Topology.MeshSideTrajectoryInstantiation",
+      "status": "VERIFIED_LOCAL",
+      "forbidden_hits": 0,
+      "axiom_audit_log": "Verified/axiom_audit_f14c.log",
+      "declarations": [
+        "PSS.Topology.traceFromStep_compatible",
+        "PSS.Topology.mkOrientedSideSystemFamily",
+        "PSS.Topology.left_right_rank_agree_on_same_side"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "T004-F14d",
+      "module": "PSS.Topology.ActualSideOrderAgreement",
+      "status": "VERIFIED_LOCAL",
+      "forbidden_hits": 0,
+      "axiom_audit_log": "Verified/axiom_audit_f14d.log",
+      "declarations": [
+        "PSS.Topology.ActualSideOrderAgreement.dirSubset_paperPairCondition",
+        "PSS.Topology.ActualSideOrderAgreement.rankOfKey_lt_iff_of_takesDir_equiv",
+        "PSS.Topology.ActualSideOrderAgreement.triangle_six_pairs_paperPairCondition",
+        "PSS.Topology.ActualSideOrderAgreement.successor_leaves_initialSegment_implies_max"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "T004-F15b",
+      "module": "PSS.Topology.PairResourcesAssembly",
+      "status": "VERIFIED_LOCAL",
+      "forbidden_hits": 0,
+      "axiom_audit_log": "Verified/axiom_audit_f15b.log",
+      "declarations": [
+        "PSS.Topology.trianglePairIndex_exists_unique",
+        "PSS.Topology.witness_card_total_le",
+        "PSS.Topology.ValidEventChain.exists_switch_of_ne"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "T002b",
+      "module": "PSS.Topology.GlobalMeshCoverageAssembly",
+      "status": "VERIFIED_LOCAL",
+      "forbidden_hits": 0,
+      "axiom_audit_log": "Verified/axiom_audit_t002b.log",
+      "declarations": [
+        "PSS.Topology.TriangulatedSideMesh.eq_univ_of_nonempty_closed_connected",
+        "PSS.Topology.TriangulatedSideMesh.three_mul_face_card_add_boundary_card_eq_two_mul_edge_card",
+        "PSS.Topology.TriangulatedSideMesh.closed_euler_bounds",
+        "PSS.Topology.TriangulatedSideMesh.outer_triangle_euler_bounds"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "T005",
+      "module": "PSS.Topology.TopologicalTheorem11Assembly",
+      "status": "VERIFIED_LOCAL",
+      "forbidden_hits": 0,
+      "axiom_audit_log": "Verified/axiom_audit_t005.log",
+      "declarations": [
+        "PSS.Topology.topological_quasiplanar_edge_bound_of_certificate",
+        "PSS.Topology.topological_quasiplanar_edge_bound_of_tight_certificate",
+        "PSS.Topology.topological_3_quasiplanar_edge_bound",
+        "PSS.Topology.euler_tight_resource_charging_le_18_k2_n",
+        "PSS.Topology.relaxed_euler_resource_charging_le_60_k2_n"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "T006-a",
+      "module": "PSS.Topology.ConcreteTrajectoryStep",
+      "status": "VERIFIED_LOCAL",
+      "forbidden_hits": 0,
+      "axiom_audit_log": "Verified/axiom_audit_t006a.log",
+      "declarations": [
+        "PSS.Topology.mkThresholdStepRule_stepCompatible",
+        "PSS.Topology.mkThresholdStepRule_nextPos_injective",
+        "PSS.Topology.traceFromStep_eq_of_le_fuel",
+        "PSS.Topology.ThresholdTrajectoryBundle.toMeshSideTrajectoryWitness"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "T006-b",
+      "module": "PSS.Topology.ActualPassagePairBundle",
+      "status": "VERIFIED_LOCAL",
+      "forbidden_hits": 0,
+      "axiom_audit_log": "Verified/axiom_audit_t006b.log",
+      "declarations": [
+        "PSS.Topology.ActualPassagePairBundle.DirectionPartition.exists_unique_split_rank",
+        "PSS.Topology.ActualPassagePairBundle.FaceSixPairSpec.order_agreement",
+        "PSS.Topology.ActualPassagePairBundle.FaceSixPairSpec.total_in_card_eq_total_out_card",
+        "PSS.Topology.ActualPassagePairBundle.switch_count_le_one_of_paperPairCondition"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "T006-c",
+      "module": "PSS.Topology.ConcreteEventTraceAssembly",
+      "status": "VERIFIED_LOCAL",
+      "forbidden_hits": 0,
+      "axiom_audit_log": "Verified/axiom_audit_t006c.log",
+      "declarations": [
+        "PSS.Topology.LabelChain.count_changes_pos_of_boundary_ne",
+        "PSS.Topology.pigeonhole_edge_bound",
+        "PSS.Topology.EventChainWitnessSystem.exists_witness",
+        "PSS.Topology.EventChainWitnessSystem.edge_card_le_180_k_sq_n"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "T006-d",
+      "module": "PSS.Topology.MeshEulerInstantiation",
+      "status": "VERIFIED_LOCAL",
+      "forbidden_hits": 0,
+      "axiom_audit_log": "Verified/axiom_audit_t006d.log",
+      "declarations": [
+        "PSS.Topology.general_euler_face_edge_bounds",
+        "PSS.Topology.general_euler_resource_budget",
+        "PSS.Topology.oriented_side_charging_of_budget",
+        "PSS.Topology.SubdividedTriangulation.budget_of_boundary_ge_three"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "T006-e",
+      "module": "PSS.Topology.UnconditionalBridgeAdapter",
+      "status": "VERIFIED_LOCAL",
+      "forbidden_hits": 0,
+      "axiom_audit_log": "Verified/axiom_audit_t006e.log",
+      "declarations": [
+        "PSS.Topology.topological_quasiplanar_180_k2_n_of_instantiation",
+        "PSS.Topology.topological_quasiplanar_180_k2_n_of_outer_triangle",
+        "PSS.Topology.topological_quasiplanar_180_k2_n_of_closed_triangulation",
+        "PSS.Topology.topological_quasiplanar_k2_720_n"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "T007-a",
+      "module": "PSS.Topology.GenericTrajectoryGlue",
+      "status": "VERIFIED_LOCAL",
+      "forbidden_hits": 0,
+      "axiom_audit_log": "Verified/axiom_audit_t007a.log",
+      "declarations": [
+        "PSS.Topology.reversedCoordinate_injective",
+        "PSS.Topology.reversedCoordinate_lt_iff",
+        "PSS.Topology.SideReversalData.rank_reverse",
+        "PSS.Topology.threshold_pair_crossing_of_strict_order",
+        "PSS.Topology.OrientedSideThresholdFamily.toTwoSidedFamily_edge_eq",
+        "PSS.Topology.toGenericOrientedSideSystemFamily"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "T007-b",
+      "module": "PSS.Topology.ActualFaceSixPairBridge",
+      "status": "VERIFIED_LOCAL",
+      "forbidden_hits": 0,
+      "axiom_audit_log": "Verified/axiom_audit_t007b.log",
+      "declarations": [
+        "PSS.Topology.facePair_distinct_sides_of_injective",
+        "PSS.Topology.exists_unique_pair_index_for_ordered_sides",
+        "PSS.Topology.OrientedFacePairBundle.pair_card_le_six_mul_faces",
+        "PSS.Topology.FaceSixPairSpec.to_side_total_le",
+        "PSS.Topology.MultiFaceSixPairFamily.total_passage_symmetry",
+        "PSS.Topology.MultiFaceSixPairFamily.all_pairs_paperPairCondition",
+        "PSS.Topology.MultiFaceSixPairFamily.all_pairs_order_agreement"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "T007-c",
+      "module": "PSS.Topology.GenericEventChainGlue",
+      "status": "VERIFIED_LOCAL",
+      "forbidden_hits": 0,
+      "axiom_audit_log": "Verified/axiom_audit_t007c.log",
+      "declarations": [
+        "PSS.Topology.PairResourcesChainAdapter.exists_witness_for_edge",
+        "PSS.Topology.PairResourcesChainAdapter.edge_card_le_witness_card",
+        "PSS.Topology.PairResourcesChainAdapter.edge_card_le_resource_sum",
+        "PSS.Topology.PairResourcesChainAdapter.edge_card_le_60_k_sq_n",
+        "PSS.Topology.PairResourcesChainAdapter.edge_card_le_180_k_sq_n"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "T007-d",
+      "module": "PSS.Topology.GenericMeshBudgetGlue",
+      "status": "VERIFIED_LOCAL",
+      "forbidden_hits": 0,
+      "axiom_audit_log": "Verified/axiom_audit_t007d.log",
+      "declarations": [
+        "PSS.Topology.corner_card_le_linear_budget",
+        "PSS.Topology.generic_triangle_system_budget_of_corner_bound",
+        "PSS.Topology.CornerBudgetCertificate.charging_le_60_k2_n",
+        "PSS.Topology.CornerBudgetCertificate.charging_le_180_k2_n",
+        "PSS.Topology.euler_budget_of_planar_bound",
+        "PSS.Topology.planar_charging_bound_explicit",
+        "PSS.Topology.corner_vs_euler_ratio"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "T007-e",
+      "module": "PSS.Topology.Theorem11MasterPipeline",
+      "status": "VERIFIED_LOCAL",
+      "forbidden_hits": 0,
+      "axiom_audit_log": "Verified/axiom_audit_t007e.log",
+      "declarations": [
+        "PSS.Topology.topological_quasiplanar_180_k2_n_of_subdivided",
+        "PSS.Topology.theorem11_master_pipeline",
+        "PSS.Topology.theorem11_master_pipeline_mono",
+        "PSS.Topology.theorem11_small_k_summary",
+        "PSS.Topology.theorem11_unconditional_of_obligations"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "T008-a",
+      "module": "PSS.Topology.CornerBudgetConstruction",
+      "status": "VERIFIED_LOCAL",
+      "forbidden_hits": 0,
+      "axiom_audit_log": "Verified/axiom_audit_t008a.log",
+      "declarations": [
+        "PSS.Topology.PlanarOuterFaceSpec.toMeshResourceBudget",
+        "PSS.Topology.PlanarOuterFaceSpec.charging_le_18_k2_n",
+        "PSS.Topology.PlanarOuterFaceSpec.growBoundary",
+        "PSS.Topology.PlanarOuterFaceSpec.clipEar",
+        "PSS.Topology.PlanarOuterFaceSpec.splitVertex",
+        "PSS.Topology.SubdividedTriangulation.charging_bound_of_boundary_ge_three",
+        "PSS.Topology.cornerBudgetCertificate_of_card_le"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "T008-b",
+      "module": "PSS.Topology.ConcreteThresholdRealization",
+      "status": "VERIFIED_LOCAL",
+      "forbidden_hits": 0,
+      "axiom_audit_log": "Verified/axiom_audit_t008b.log",
+      "declarations": [
+        "PSS.Topology.affineStep_preserves_lt",
+        "PSS.Topology.TerminatesWithin_of_rank_decrease",
+        "PSS.Topology.traceFromStep_stable_of_rank_decrease",
+        "PSS.Topology.SideReversalData.of_neg_equiv",
+        "PSS.Topology.step_eq_some_of_active_true",
+        "PSS.Topology.step_dir_determined_by_split"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "T008-c",
+      "module": "PSS.Topology.ConcreteSixPairConstruction",
+      "status": "VERIFIED_LOCAL",
+      "forbidden_hits": 0,
+      "axiom_audit_log": "Verified/axiom_audit_t008c.log",
+      "declarations": [
+        "PSS.Topology.ConcreteSixPairConstruction.DirectionPartition.ofThreshold",
+        "PSS.Topology.ConcreteSixPairConstruction.DirectionPartition.ofStrictThreshold",
+        "PSS.Topology.ConcreteSixPairConstruction.DirectionPartition.of_monotone_bool",
+        "PSS.Topology.ConcreteSixPairConstruction.FaceSixPairSpec.ofUniformThreshold",
+        "PSS.Topology.ConcreteSixPairConstruction.FaceSixPairSpec.ofUniformThreshold_switch_bound"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "T008-d",
+      "module": "PSS.Topology.ConcreteChainConstruction",
+      "status": "VERIFIED_LOCAL",
+      "forbidden_hits": 0,
+      "axiom_audit_log": "Verified/axiom_audit_t008d.log",
+      "declarations": [
+        "PSS.Topology.ConcreteValidChain.ofFin_valid",
+        "PSS.Topology.ConcreteValidChain.exists_adjacent_switch_or_none_of_ofFin",
+        "PSS.Topology.ConcreteValidChain.toLabelChain",
+        "PSS.Topology.ConcreteChainSpec.toPairResourcesChainAdapter",
+        "PSS.Topology.ConcreteChainSpec.edge_card_le_60_k_sq_n",
+        "PSS.Topology.ConcreteChainSpec.edge_card_le_180_k_sq_n"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "T008-e",
+      "module": "PSS.Topology.ObligationsReductionPipeline",
+      "status": "VERIFIED_LOCAL",
+      "forbidden_hits": 0,
+      "axiom_audit_log": "Verified/axiom_audit_t008e.log",
+      "declarations": [
+        "PSS.Topology.GeometricSubObligations.toSubdividedInstantiation",
+        "PSS.Topology.theorem11_of_sub_obligations",
+        "PSS.Topology.theorem11_of_open_sub_obligations",
+        "PSS.Topology.open_sub_obligations_mono",
+        "PSS.Topology.open_sub_obligations_of_closed",
+        "PSS.Topology.theorem11_small_k_of_open_sub_obligations"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "T009-a",
+      "module": "PSS.Topology.DirectedMeshGeometry",
+      "status": "VERIFIED_LOCAL",
+      "warnings": 0,
+      "forbidden_hits": 0,
+      "leanchecker_rc": 0,
+      "leanchecker_log": "Verified/leanchecker_DirectedMeshGeometry.log",
+      "declarations": [
+        "PSS.Topology.NormalizedMeshCtx",
+        "PSS.Topology.NormalizedMeshCtx.DSide",
+        "PSS.Topology.NormalizedMeshCtx.card_DSide_le",
+        "PSS.Topology.NormalizedMeshCtx.meshFaces",
+        "PSS.Topology.NormalizedMeshCtx.card_meshFaces_le",
+        "PSS.Topology.NormalizedMeshCtx.leftCorner"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "T009-b",
+      "module": "PSS.Topology.DirectedMeshStep",
+      "status": "VERIFIED_LOCAL",
+      "warnings": 0,
+      "forbidden_hits": 0,
+      "leanchecker_rc": 0,
+      "leanchecker_log": "Verified/leanchecker_DirectedMeshStep.log",
+      "declarations": [
+        "PSS.Topology.NormalizedMeshCtx.CrossesPos",
+        "PSS.Topology.NormalizedMeshCtx.CrossesNeg",
+        "PSS.Topology.NormalizedMeshCtx.goingFwd",
+        "PSS.Topology.NormalizedMeshCtx.det_transverse_at_hit"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "T009-c",
+      "module": "PSS.Topology.DirectedTrajectorySystem",
+      "status": "VERIFIED_LOCAL",
+      "warnings": 0,
+      "forbidden_hits": 0,
+      "leanchecker_rc": 0,
+      "leanchecker_log": "Verified/leanchecker_DirectedTrajectorySystem.log",
+      "declarations": [
+        "PSS.Topology.isKQuasiplanar_of_crosses_imp",
+        "PSS.Topology.NormalizedMeshCtx.fwdPath",
+        "PSS.Topology.NormalizedMeshCtx.fwdKey_reversal_crosses",
+        "PSS.Topology.NormalizedMeshCtx.sideSystem"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "T009-d",
+      "module": "PSS.Topology.ActualPairResources",
+      "status": "VERIFIED_LOCAL",
+      "warnings": 0,
+      "forbidden_hits": 0,
+      "leanchecker_rc": 0,
+      "leanchecker_log": "Verified/leanchecker_ActualPairResources.log",
+      "declarations": [
+        "PSS.Topology.NormalizedMeshCtx.faceEntrySide",
+        "PSS.Topology.NormalizedMeshCtx.directedExitPair",
+        "PSS.Topology.NormalizedMeshCtx.directedExitPair_paperPairCondition",
+        "PSS.Topology.NormalizedMeshCtx.actualPairResources"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "T009-e",
+      "module": "PSS.Topology.UnconditionalTheorem11",
+      "status": "VERIFIED_LOCAL",
+      "warnings": 0,
+      "forbidden_hits": 0,
+      "leanchecker_rc": 0,
+      "leanchecker_log": "Verified/leanchecker_UnconditionalTheorem11.log",
+      "axiom_audit_log": "Verified/axiom_audit_unconditional_theorem11.log",
+      "declarations": [
+        "PSS.Topology.NormalizedMeshCtx.actualTrace",
+        "PSS.Topology.NormalizedMeshCtx.edgeCount_le_108_k2_n",
+        "PSS.Topology.topological_quasiplanar_108_k2_n",
+        "PSS.Topology.edgeCount_eq_card_edgeFinset",
+        "PSS.Topology.topological_quasiplanar_108_k2_n_edgeFinset",
+        "PSS.Topology.topological_quasiplanar_180_k2_n",
+        "PSS.Topology.topological_quasiplanar_uniform_O_k2_n",
+        "PSS.Topology.topological_quasiplanar_O_k2_n",
+        "PSS.Topology.topological_quasiplanar_small_k"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "semantic_notes": {
+    "main_theorem": "PSS.Topology.topological_quasiplanar_108_k2_n",
+    "mathlib_edge_finset_form": "PSS.Topology.topological_quasiplanar_108_k2_n_edgeFinset",
+    "uniform_asymptotic_form": "PSS.Topology.topological_quasiplanar_uniform_O_k2_n",
+    "crossing_convention": "Crosses e f := e ≠ f ∧ InteriorMeet (D.curve e) (D.curve f) (standard non-endpoint interior intersection; matches proper crossings on drawings without tangential touching; allows multiple crossings per edge pair and crossings between adjacent edges; requires no finiteness or triple-crossing assumptions on the input drawing)."
+  }
+}

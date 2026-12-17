@@ -1,0 +1,33 @@
+@PSS.Topology.topological_quasiplanar_108_k2_n : ∀ {V : Type u_1} [inst : LinearOrder V] [inst_1 : Fintype V]
+  {G : SimpleGraph V} (D : PSS.Topology.Drawing G) {k : ℕ},
+  D.IsKQuasiplanar k → PSS.Topology.edgeCount G ≤ 108 * k ^ 2 * Fintype.card V
+@PSS.Topology.edgeCount_eq_card_edgeFinset : ∀ {V : Type u_1} [inst : LinearOrder V] [inst_1 : Fintype V]
+  (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj], PSS.Topology.edgeCount G = G.edgeFinset.card
+@PSS.Topology.topological_quasiplanar_108_k2_n_edgeFinset : ∀ {V : Type u_1} [inst : LinearOrder V] [inst_1 : Fintype V]
+  {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj] (D : PSS.Topology.Drawing G) {k : ℕ},
+  D.IsKQuasiplanar k → G.edgeFinset.card ≤ 108 * k ^ 2 * Fintype.card V
+@PSS.Topology.topological_quasiplanar_180_k2_n : ∀ {V : Type u_1} [inst : LinearOrder V] [inst_1 : Fintype V]
+  {G : SimpleGraph V} (D : PSS.Topology.Drawing G) {k : ℕ},
+  D.IsKQuasiplanar k → PSS.Topology.edgeCount G ≤ 180 * k ^ 2 * Fintype.card V
+PSS.Topology.topological_quasiplanar_uniform_O_k2_n : ∃ C,
+  ∀ {V : Type u_1} [inst : LinearOrder V] [inst_1 : Fintype V] {G : SimpleGraph V} (D : PSS.Topology.Drawing G) {k : ℕ},
+    D.IsKQuasiplanar k → PSS.Topology.edgeCount G ≤ C * k ^ 2 * Fintype.card V
+@PSS.Topology.topological_quasiplanar_O_k2_n : ∀ {V : Type u_1} [inst : LinearOrder V] [inst_1 : Fintype V]
+  {G : SimpleGraph V} (D : PSS.Topology.Drawing G) {k : ℕ},
+  D.IsKQuasiplanar k → ∃ C, PSS.Topology.edgeCount G ≤ C * k ^ 2 * Fintype.card V
+@PSS.Topology.topological_quasiplanar_small_k : ∀ {V : Type u_1} [inst : LinearOrder V] [inst_1 : Fintype V]
+  {G : SimpleGraph V} (D : PSS.Topology.Drawing G),
+  (D.IsKQuasiplanar 2 → PSS.Topology.edgeCount G ≤ 432 * Fintype.card V) ∧
+    (D.IsKQuasiplanar 3 → PSS.Topology.edgeCount G ≤ 972 * Fintype.card V) ∧
+      (D.IsKQuasiplanar 4 → PSS.Topology.edgeCount G ≤ 1728 * Fintype.card V) ∧
+        (D.IsKQuasiplanar 5 → PSS.Topology.edgeCount G ≤ 2700 * Fintype.card V)
+'PSS.Topology.topological_quasiplanar_108_k2_n' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSS.Topology.edgeCount_eq_card_edgeFinset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSS.Topology.topological_quasiplanar_108_k2_n_edgeFinset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSS.Topology.topological_quasiplanar_180_k2_n' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSS.Topology.topological_quasiplanar_uniform_O_k2_n' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSS.Topology.topological_quasiplanar_O_k2_n' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSS.Topology.topological_quasiplanar_small_k' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSS.Topology.NormalizedMeshCtx.edgeCount_le_108_k2_n' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSS.Topology.NormalizedMeshCtx.actualPairResources' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSS.Topology.NormalizedMeshCtx.actualTrace' depends on axioms: [propext, Classical.choice, Quot.sound]

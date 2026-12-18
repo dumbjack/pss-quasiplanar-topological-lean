@@ -1,5 +1,7 @@
 # `pss-quasiplanar-topological-lean`
 
+> To the best of our knowledge as of December 18, 2026, this is the **first publicly available Lean 4 formalization** of the O(k²n) edge bound for general topological quasiplanar graphs (Theorem 1.1 of Milojević et al.).
+
 **Contribution and AI disclosure**
 
 洪浩淼 (Hong Haomiao) (GitHub: dumbjack) helped design the automation workflow and serves as project maintainer. AI agents generated the new mathematical reasoning and Lean proofs for this project. The maintainer claims no personal authorship of the mathematical arguments or proof code. Credit for prior results and formalizations belongs to the cited authors. Verification used automated tools. No independent human mathematical review is claimed.

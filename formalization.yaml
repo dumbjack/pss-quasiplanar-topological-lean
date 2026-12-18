@@ -11,9 +11,9 @@ project:
     The proof formalizes a triangulation and charging argument and counts
     undirected edges using Mathlib's edge finset.
   authors:
-    - "Hong Haomiao"
+    - "洪浩淼 (Hong Haomiao)"
   responsible_maintainers:
-    - "Hong Haomiao"
+    - "洪浩淼 (Hong Haomiao)"
   license: "Apache-2.0"
 
 classification:
@@ -59,7 +59,7 @@ automation:
       framework: "OpenAI Codex"
       tool_setup: "Prepared the Palomar modules and metadata, ported the project to Lean modules, and ran build checks."
   notes: >-
-    Hong Haomiao reports that the proof development was entirely AI-generated.
+    洪浩淼 (Hong Haomiao) (GitHub: dumbjack) helped design the automation workflow and serves as project maintainer. AI agents generated the new mathematical reasoning and Lean proofs for this project. The maintainer claims no personal authorship of the mathematical arguments or proof code. Credit for prior results and formalizations belongs to the cited authors. Verification used automated tools. No independent human mathematical review is claimed.
     The original model names, prompting history, and cost were not supplied.
 
 fidelity:

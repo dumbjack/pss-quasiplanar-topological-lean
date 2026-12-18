@@ -1,8 +1,11 @@
 # `pss-quasiplanar-topological-lean`
 
-Unconditional Lean 4 formalization of the general topological $O(k^2 n)$ edge bound for $k$-quasiplanar graphs (Theorem 1.1 of [arXiv:2611.21416](https://arxiv.org/abs/2611.21416), *Quadratic and linear bounds for quasiplanar graphs*, by Aleksa Milojević, Patryk Morawski, János Pach, Ankan Sadhu, Benny Sudakov, Gábor Tardos, Istvan Tomon, and Ji Zeng), with explicit constant **108**.
+**Contribution and AI disclosure**
 
-Formalization credited to **Hong Haomiao**. The proof development was entirely AI-generated.
+洪浩淼 (Hong Haomiao) (GitHub: dumbjack) helped design the automation workflow and serves as project maintainer. AI agents generated the new mathematical reasoning and Lean proofs for this project. The maintainer claims no personal authorship of the mathematical arguments or proof code. Credit for prior results and formalizations belongs to the cited authors. Verification used automated tools. No independent human mathematical review is claimed.
+
+
+Unconditional Lean 4 formalization of the general topological $O(k^2 n)$ edge bound for $k$-quasiplanar graphs (Theorem 1.1 of [arXiv:2611.21416](https://arxiv.org/abs/2611.21416), *Quadratic and linear bounds for quasiplanar graphs*, by Aleksa Milojević, Patryk Morawski, János Pach, Ankan Sadhu, Benny Sudakov, Gábor Tardos, Istvan Tomon, and Ji Zeng), with explicit constant **108**.
 
 > **Scope note:** This repository covers **general topological** $k$-quasiplanar drawings ($O(k^2 n)$). It is strictly separate from the straight-line geometric track ($8kn$ and $10|V|$ for $k=3$).
 
